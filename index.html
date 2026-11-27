@@ -17,198 +17,26 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233A2217'/%3E%3Cpath d='M9.5 25V15a6.5 6.5 0 0 1 13 0v10z' fill='%23EEEAE3'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%233A2217'/%3E%3Cpath d='M9.5 25V15a6.5 6.5 0 0 1 13 0v10z' fill='%23EEEAE3'/%3E%3C/svg%3E">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 
-  <style>
-    :root {
-      --bg: #EEEAE3;
-      --bg-soft: #E6E0D6;
-      --ink: #24160F;
-      --brown: #3A2217;
-      --muted: #6B5B50;
-      --line: rgba(36, 22, 15, .22);
-      --pad: clamp(20px, 4vw, 56px);
-      --display: "Inter Tight", "Inter", "Helvetica Neue", Arial, sans-serif;
-      --text: "Inter", "Helvetica Neue", Arial, sans-serif;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; scroll-padding-top: 72px; }
-    body {
-      background: var(--bg);
-      color: var(--ink);
-      font-family: var(--text);
-      font-size: 16px;
-      line-height: 1.55;
-      -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
-    }
-    a { color: inherit; text-decoration: none; }
-    ul { list-style: none; }
-    img { display: block; max-width: 100%; }
-    :focus-visible { outline: 2px solid var(--brown); outline-offset: 3px; border-radius: 4px; }
-    .wrap { max-width: 1440px; margin-inline: auto; padding-inline: var(--pad); }
-    .label {
-      font-size: 13px; letter-spacing: .02em; color: var(--muted);
-      display: flex; gap: 10px; align-items: baseline;
-    }
-
-    /* ───────── Nav ───────── */
-    .nav {
-      position: sticky; top: 0; z-index: 20;
-      background: color-mix(in srgb, var(--bg) 88%, transparent);
-      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--line);
-    }
-    .nav-in {
-      max-width: 1440px; margin: 0 auto; padding: 0 var(--pad);
-      height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 24px;
-    }
-    .brand { font-family: var(--display); font-weight: 600; font-size: 15px; letter-spacing: -.01em; white-space: nowrap; }
-    .nav-links { display: flex; gap: 32px; font-size: 14px; }
-    .nav-links a { color: var(--muted); transition: color .2s; }
-    .nav-links a:hover { color: var(--ink); }
-    .nav-right { display: flex; align-items: center; gap: 14px; }
-    .lang { display: flex; font-size: 12px; font-weight: 500; border: 1px solid var(--line); border-radius: 999px; padding: 2px; }
-    .lang button {
-      font: inherit; background: none; border: 0; cursor: pointer; color: var(--muted);
-      padding: 4px 10px; border-radius: 999px; transition: background .2s, color .2s;
-    }
-    .lang button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
-    .pill {
-      display: inline-flex; align-items: center; gap: 8px; white-space: nowrap;
-      font-size: 14px; font-weight: 500; padding: 9px 18px; border-radius: 999px;
-      background: var(--ink); color: var(--bg); transition: background .2s, transform .2s;
-    }
-    .pill:hover { background: var(--brown); transform: translateY(-1px); }
-    .pill.ghost { background: transparent; color: var(--ink); border: 1px solid var(--ink); }
-    .pill.ghost:hover { background: var(--ink); color: var(--bg); }
-
-    /* ───────── Hero ───────── */
-    main section.hero {
-      display: flex; flex-direction: column;
-      gap: clamp(32px, 4vw, 56px);
-      padding-top: clamp(24px, 3vw, 40px); padding-bottom: 0;
-    }
-    .hero-meta {
-      display: flex; justify-content: space-between; gap: 16px;
-      font-size: 13px; color: var(--muted);
-      padding-bottom: 14px; border-bottom: 1px solid var(--line);
-    }
-    .display {
-      font-family: var(--display); font-weight: 500;
-      font-size: clamp(2.2rem, 5.4vw, 5.5rem);
-      line-height: .98; letter-spacing: -.05em;
-    }
-    .line { display: block; overflow: hidden; padding-top: .14em; margin-top: -.14em; padding-bottom: .17em; margin-bottom: -.17em; }
-    .line > span { display: block; transform: translateY(110%); animation: rise 1s cubic-bezier(.2,.7,.2,1) forwards; animation-delay: calc(var(--i) * .09s + .1s); }
-    @keyframes rise { to { transform: none; } }
-    @keyframes fade { to { opacity: 1; } }
-    .tagline {
-      margin-top: clamp(14px, 2vw, 24px);
-      font-family: var(--display); font-weight: 500; letter-spacing: -.035em; line-height: 1.1;
-      font-size: clamp(1.1rem, 1.9vw, 1.7rem); color: var(--muted);
-      text-wrap: balance; opacity: 0; animation: fade 1s .5s ease forwards;
-    }
-
-    .hero-bottom {
-      padding-top: 24px; border-top: 1px solid var(--ink);
-      display: grid; grid-template-columns: 1fr auto; gap: clamp(20px, 4vw, 64px); align-items: start;
-    }
-    .hero-bottom p { font-size: clamp(15px, 1.25vw, 17.5px); color: var(--ink); max-width: 60ch; }
-    .hero-bottom .ctas { display: flex; flex-wrap: wrap; gap: 10px; }
-
-    /* ───────── About / stats ───────── */
-    main section { padding-top: clamp(72px, 10vw, 140px); }
-    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 96px); margin-top: 28px; align-items: start; }
-    .statement {
-      font-family: var(--display); font-weight: 500; letter-spacing: -.035em; line-height: 1.08;
-      font-size: clamp(1.7rem, 3.3vw, 3.2rem);
-    }
-    .stats { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
-    .stat { padding: clamp(18px, 2vw, 28px); border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); min-height: clamp(170px, 18vw, 250px); display: flex; flex-direction: column; justify-content: space-between; gap: 18px; }
-    .stat .n { font-family: var(--display); font-weight: 500; font-size: clamp(2.8rem, 5.2vw, 5rem); letter-spacing: -.05em; line-height: 1; }
-    .stat p { font-size: 13.5px; color: var(--muted); max-width: 22ch; line-height: 1.4; }
-    .stat .tiny { font-size: 13px; letter-spacing: .02em; opacity: .7; }
-    .stat.dark { background: var(--brown); color: var(--bg); border-color: var(--brown); }
-    .stat.dark p { color: inherit; font-size: clamp(15px, 1.35vw, 18px); max-width: 24ch; line-height: 1.3; letter-spacing: -.01em; }
-
-    /* ───────── Experience ───────── */
-    .sec-head { display: flex; flex-direction: column; gap: 24px; margin-bottom: clamp(36px, 5vw, 64px); }
-    .h2 { font-family: var(--display); font-weight: 500; font-size: clamp(2.6rem, 7vw, 7.5rem); line-height: .98; letter-spacing: -.05em; }
-    .jobs { border-top: 1px solid var(--ink); }
-    .job {
-      display: grid; grid-template-columns: minmax(150px, .7fr) 1.35fr 1.25fr; gap: clamp(16px, 3vw, 48px);
-      padding: clamp(22px, 2.6vw, 34px) clamp(0px, 1vw, 12px);
-      border-bottom: 1px solid var(--line); transition: background .3s;
-    }
-    .job:hover { background: var(--bg-soft); }
-    .job-date { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; font-size: 14px; font-variant-numeric: tabular-nums; }
-    .tag { font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid currentColor; }
-    .job h3 { font-family: var(--display); font-weight: 500; font-size: clamp(1.35rem, 2.3vw, 2.2rem); letter-spacing: -.035em; line-height: 1.12; }
-    .role { margin-top: 8px; font-size: 14.5px; color: var(--muted); }
-    .job-list { display: grid; gap: 7px; font-size: 14.5px; align-content: start; }
-    .job-list li { display: grid; grid-template-columns: 18px 1fr; }
-    .job-list li::before { content: "—"; color: var(--muted); }
-    .job.now { background: var(--brown); color: var(--bg); border-bottom-color: var(--brown); margin: 0 calc(var(--pad) * -.25); padding-left: calc(clamp(0px, 1vw, 12px) + var(--pad) * .25); padding-right: calc(clamp(0px, 1vw, 12px) + var(--pad) * .25); }
-    .job.now:hover { background: var(--brown); }
-    .job.now .role, .job.now .job-list li::before { color: rgba(238, 234, 227, .65); }
-
-    /* ───────── Education & skills ───────── */
-    .two { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 96px); }
-    .edu .big { font-family: var(--display); font-weight: 500; font-size: clamp(1.6rem, 3vw, 2.8rem); letter-spacing: -.04em; line-height: 1.1; margin-top: 28px; }
-    .edu .meta { margin-top: 14px; color: var(--muted); font-size: 15px; }
-    .edu .year { font-family: var(--display); font-size: clamp(3rem, 6vw, 6rem); letter-spacing: -.05em; font-weight: 500; line-height: 1; margin-top: 28px; }
-    .skills { border-top: 1px solid var(--ink); margin-top: 28px; }
-    .skills li { display: flex; gap: 20px; align-items: baseline; padding: 16px 0; border-bottom: 1px solid var(--line); font-family: var(--display); font-weight: 500; font-size: clamp(1.25rem, 2vw, 1.9rem); letter-spacing: -.03em; transition: padding .3s; }
-    .skills li:hover { padding-left: 10px; }
-
-    /* ───────── Contact ───────── */
-    .contact { margin-top: clamp(72px, 10vw, 140px); background: var(--brown); color: var(--bg); padding: clamp(56px, 8vw, 110px) 0 28px; }
-    .contact .h2 { margin: 0 0 clamp(28px, 4vw, 48px); font-size: clamp(1.9rem, 3.8vw, 3.5rem); line-height: 1.05; letter-spacing: -.04em; }
-    .links { border-top: 1px solid rgba(238, 234, 227, .35); }
-    .links a { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 16px 0; border-bottom: 1px solid rgba(238, 234, 227, .2); font-family: var(--display); font-weight: 500; font-size: clamp(1.1rem, 1.7vw, 1.5rem); letter-spacing: -.03em; transition: padding .3s, background .3s; }
-    .links a small { font-family: var(--text); font-size: 14px; font-weight: 400; letter-spacing: 0; color: rgba(238, 234, 227, .65); }
-    .links a:hover { padding-left: 14px; padding-right: 14px; background: rgba(238, 234, 227, .06); }
-    footer { margin-top: clamp(48px, 7vw, 96px); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 13px; color: rgba(238, 234, 227, .6); }
-
-    /* ───────── Reveal on scroll (chỉ bật khi có JS) ───────── */
-    .js .reveal { opacity: 0; transform: translateY(18px); transition: opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1); }
-    .js .reveal.in { opacity: 1; transform: none; }
-
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      .line > span { transform: none; animation: none; }
-      .tagline { opacity: 1; animation: none; }
-      .js .reveal { opacity: 1; transform: none; transition: none; }
-    }
-
-    /* ───────── Responsive ───────── */
-    @media (max-width: 960px) {
-      .nav-links { display: none; }
-      .hero-bottom { grid-template-columns: 1fr; }
-      .about-grid, .two { grid-template-columns: 1fr; }
-      .job { grid-template-columns: 1fr; gap: 14px; }
-      .job-date { flex-direction: row; align-items: center; gap: 12px; }
-    }
-    @media (max-width: 520px) {
-      .display { font-size: 9.6vw; }      .nav-in { height: 58px; }
-      .pill.nav-cta { display: none; }
-      .stat { min-height: 150px; }
-      .links a small { display: none; }
-    }
-  </style>
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/main.js" defer></script>
 </head>
 <body id="top">
+  <a class="skip" href="#main" data-en="Skip to content">Bỏ qua điều hướng</a>
 
+  <!-- ═════════ NAV ═════════ -->
   <header class="nav">
-    <div class="nav-in">
+    <div class="wrap nav-in">
       <a class="brand" href="#top">Vũ Quang Tiến</a>
-      <nav class="nav-links" aria-label="Điều hướng">
+      <nav class="nav-links" id="menu" aria-label="Điều hướng" data-en-aria="Navigation">
         <a href="#about" data-en="About">Giới thiệu</a>
+        <a href="#projects" data-en="Projects">Dự án</a>
         <a href="#experience" data-en="Experience">Kinh nghiệm</a>
         <a href="#skills" data-en="Skills">Kỹ năng</a>
         <a href="#contact" data-en="Contact">Liên hệ</a>
@@ -218,78 +46,164 @@
           <button type="button" data-lang="vi" aria-pressed="true">VI</button>
           <button type="button" data-lang="en" aria-pressed="false">EN</button>
         </div>
-        <a class="pill nav-cta" href="https://www.behance.net/tienvuid" target="_blank" rel="noopener">Behance ↗</a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu <i aria-hidden="true"></i></button>
       </div>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <!-- ═════════ HERO ═════════ -->
     <section class="hero wrap">
-      <div class="hero-meta">
-        <span>Interior designer</span>
-        <span>CEO · 945 Design</span>
-      </div>
+      <p class="eyebrow"><span>Interior designer</span><span>CEO · 945 Design</span></p>
 
-      <div>
-        <h1 class="display"><span class="line"><span style="--i:0">Vũ Quang Tiến</span></span></h1>
-        <p class="tagline" data-en="Designing spaces worth living in.">Thiết kế những không gian đáng sống.</p>
-      </div>
+      <h1 class="display">
+        <span class="line"><span style="--i:0">Vũ Quang <em>Tiến</em></span></span>
+      </h1>
+      <p class="tagline fade" data-en="Designing spaces worth living in.">Thiết kế những không gian đáng sống.</p>
 
-      <div class="hero-bottom">
-        <p data-en="My goal is to keep developing and refining my interior design skills — from capturing new trends to creatively crafting unique, engaging living spaces — while delivering the highest value to clients and the company.">
-          Mục tiêu của mình là không ngừng trau dồi kỹ năng thiết kế nội thất: từ nắm bắt xu hướng mới đến sáng tạo những không gian sống độc đáo, cuốn hút — và mang lại giá trị cao nhất cho khách hàng và công ty.
-        </p>
+      <div class="hero-bottom fade">
+        <p class="lead" data-en="My goal is to keep developing and refining my interior design skills — from capturing new trends to creatively crafting unique, engaging living spaces — while delivering the highest value to clients and the company.">Mục tiêu của mình là không ngừng trau dồi kỹ năng thiết kế nội thất: từ nắm bắt xu hướng mới đến sáng tạo những không gian sống độc đáo, cuốn hút — và mang lại giá trị cao nhất cho khách hàng và công ty.</p>
         <div class="ctas">
-          <a class="pill" href="#experience" data-en="View experience ↓">Xem kinh nghiệm ↓</a>
-          <a class="pill ghost" href="#contact" data-en="Get in touch">Liên hệ</a>
+          <a class="btn primary down" href="#projects"><span data-en="View projects">Xem dự án</span>
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M8 1v14M2 9l6 6 6-6"/></svg></a>
+          <a class="btn" href="#contact"><span data-en="Get in touch">Liên hệ</span>
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M1 8h14M9 2l6 6-6 6"/></svg></a>
         </div>
       </div>
     </section>
 
-    <!-- ═════════ ABOUT ═════════ -->
-    <section id="about" class="wrap">
-      <div class="label reveal"><span data-en="About">Giới thiệu</span></div>
+    <!-- ═════════ 01 · ABOUT ═════════ -->
+    <section id="about" class="section wrap">
       <div class="about-grid">
-        <p class="statement reveal" data-en="Since 2017, I've worked on houses, apartments, offices and even gaming cafés — from the first idea and drawings to the finished build.">
-          Từ năm 2017, mình đồng hành cùng những ngôi nhà, căn hộ, văn phòng và cả quán gaming café — từ ý tưởng, bản vẽ đến lúc công trình hoàn thiện.
-        </p>
-        <div class="stats reveal">
-          <div class="stat">
-            <div class="n"><span data-years-since="2017-04">9</span>+</div>
-            <p data-en="years in the field, since 04/2017">năm trong nghề, từ 04/2017</p>
-          </div>
-          <div class="stat">
-            <div class="n">5</div>
-            <p data-en="roles at 5 companies, from designer to CEO">vị trí tại 5 công ty, từ nhân viên thiết kế đến CEO</p>
-          </div>
-          <div class="stat">
-            <div class="n"><span data-years-since="2022-02">4</span>+</div>
-            <p data-en="years as CEO at 945 Design">năm làm CEO tại 945 Design</p>
-          </div>
-          <div class="stat dark">
-            <div class="tiny" data-en="Promise">Cam kết</div>
-            <p data-en="Every drawing is a promise: the finished space should match the paper.">Mỗi bản vẽ là một lời hứa: công trình ngoài đời phải đúng như trên giấy.</p>
-          </div>
+        <p class="eyebrow reveal"><b>01</b><span data-en="About">Giới thiệu</span></p>
+        <p class="statement reveal" data-en="Since 2017, I've worked on houses, apartments, offices and even gaming cafés — from the first idea and drawings to the finished build.">Từ năm 2017, mình đồng hành cùng những ngôi nhà, căn hộ, văn phòng và cả quán gaming café — từ ý tưởng, bản vẽ đến lúc công trình hoàn thiện.</p>
+      </div>
+
+      <div class="stats">
+        <div class="stat reveal" style="--d:0">
+          <div class="n"><span data-years-since="2017-04">9</span><sup>+</sup></div>
+          <p data-en="years in the field, since 04/2017">năm trong nghề, từ 04/2017</p>
+        </div>
+        <div class="stat reveal" style="--d:1">
+          <div class="n">5</div>
+          <p data-en="roles at 5 companies, from designer to CEO">vị trí tại 5 công ty, từ nhân viên thiết kế đến CEO</p>
+        </div>
+        <div class="stat reveal" style="--d:2">
+          <div class="n"><span data-years-since="2022-02">4</span><sup>+</sup></div>
+          <p data-en="years as CEO at 945 Design">năm làm CEO tại 945 Design</p>
+        </div>
+        <div class="stat quote reveal" style="--d:3">
+          <span class="tag" data-en="Promise">Cam kết</span>
+          <p class="q" data-en="Every drawing is a promise: the finished space should match the paper.">Mỗi bản vẽ là một lời hứa: công trình ngoài đời phải đúng như trên giấy.</p>
         </div>
       </div>
     </section>
 
-    <!-- ═════════ EXPERIENCE ═════════ -->
-    <section id="experience" class="wrap">
+    <!-- ═════════ 02 · PROJECTS ═════════
+         Ảnh bìa lấy từ Behance, nằm trong images/behance/ (36 dự án).
+         ĐỔI DỰ ÁN: mở design-system/chon-anh-behance.html trên trình duyệt → bấm "Copy mã HTML"
+         ở dự án muốn dùng → dán đè lên một khối <figure>...</figure> bên dưới.
+         Lưới đều 3 cột: nên để số dự án chia hết cho 3 (3, 6, 9...) cho hàng cuối đủ ô.
+         Dùng ảnh riêng: bỏ vào images/projects/ rồi sửa src (nên ngang, tỉ lệ ~ 808×632, < 300KB). -->
+    <section id="projects" class="section wrap">
       <div class="sec-head">
-        <div class="label reveal"><span data-en="Career">Sự nghiệp</span></div>
-        <h2 class="h2 reveal" data-en="Work<br>experience">Kinh nghiệm<br>làm việc</h2>
+        <p class="eyebrow reveal"><b>02</b><span data-en="Projects">Dự án</span></p>
+        <h2 class="h2 reveal" data-en="Selected <em>works</em>">Dự án <em>tiêu biểu</em></h2>
       </div>
 
-      <div class="jobs">
+      <div class="projects">
+        <figure class="project reveal">
+          <a href="https://www.behance.net/gallery/257288283/AMAN-THAILAND" target="_blank" rel="noopener">
+            <div class="ph">
+              <img src="images/behance/aman-thailand-8283.webp" alt="AMAN THAILAND" width="808" height="632" loading="lazy" decoding="async">
+            </div>
+            <figcaption>
+              <h3 class="h3">AMAN THAILAND</h3>
+              <p data-en="View on Behance ↗">Xem trên Behance ↗</p>
+            </figcaption>
+          </a>
+        </figure>
+
+        <figure class="project reveal">
+          <a href="https://www.behance.net/gallery/239753091/Locs-Apartment" target="_blank" rel="noopener">
+            <div class="ph">
+              <img src="images/behance/locs-apartment-3091.webp" alt="Loc&#x27;s Apartment" width="808" height="632" loading="lazy" decoding="async">
+            </div>
+            <figcaption>
+              <h3 class="h3">Loc&#x27;s Apartment</h3>
+              <p data-en="View on Behance ↗">Xem trên Behance ↗</p>
+            </figcaption>
+          </a>
+        </figure>
+
+        <figure class="project reveal">
+          <a href="https://www.behance.net/gallery/235472083/Trungs-Apartment" target="_blank" rel="noopener">
+            <div class="ph">
+              <img src="images/behance/trungs-apartment-2083.webp" alt="Trung&#x27;s Apartment" width="808" height="632" loading="lazy" decoding="async">
+            </div>
+            <figcaption>
+              <h3 class="h3">Trung&#x27;s Apartment</h3>
+              <p data-en="View on Behance ↗">Xem trên Behance ↗</p>
+            </figcaption>
+          </a>
+        </figure>
+
+        <figure class="project reveal">
+          <a href="https://www.behance.net/gallery/231079627/Trucs-House-LK" target="_blank" rel="noopener">
+            <div class="ph">
+              <img src="images/behance/trucs-house-lk-9627.webp" alt="Truc&#x27;s House - LK" width="808" height="632" loading="lazy" decoding="async">
+            </div>
+            <figcaption>
+              <h3 class="h3">Truc&#x27;s House - LK</h3>
+              <p data-en="View on Behance ↗">Xem trên Behance ↗</p>
+            </figcaption>
+          </a>
+        </figure>
+
+        <figure class="project reveal">
+          <a href="https://www.behance.net/gallery/226448871/Hanhs-Apartment" target="_blank" rel="noopener">
+            <div class="ph">
+              <img src="images/behance/hanhs-apartment-8871.webp" alt="Hanh&#x27;s Apartment" width="808" height="632" loading="lazy" decoding="async">
+            </div>
+            <figcaption>
+              <h3 class="h3">Hanh&#x27;s Apartment</h3>
+              <p data-en="View on Behance ↗">Xem trên Behance ↗</p>
+            </figcaption>
+          </a>
+        </figure>
+
+        <figure class="project reveal">
+          <a href="https://www.behance.net/gallery/226447957/Steves-house" target="_blank" rel="noopener">
+            <div class="ph">
+              <img src="images/behance/steves-house-7957.webp" alt="Steve&#x27;s house" width="808" height="632" loading="lazy" decoding="async">
+            </div>
+            <figcaption>
+              <h3 class="h3">Steve&#x27;s house</h3>
+              <p data-en="View on Behance ↗">Xem trên Behance ↗</p>
+            </figcaption>
+          </a>
+        </figure>
+      </div>
+
+      <p class="more reveal"><a class="btn" href="https://www.behance.net/tienvuid" target="_blank" rel="noopener"><span data-en="All projects on Behance">Xem tất cả dự án trên Behance</span>
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M3 13L13 3M5 3h8v8"/></svg></a></p>
+    </section>
+
+    <!-- ═════════ 03 · EXPERIENCE ═════════ -->
+    <section id="experience" class="section wrap">
+      <div class="sec-head">
+        <p class="eyebrow reveal"><b>03</b><span data-en="Career">Sự nghiệp</span></p>
+        <h2 class="h2 reveal" data-en="Work <em>experience</em>">Kinh nghiệm <em>làm việc</em></h2>
+      </div>
+
+      <div class="timeline">
         <article class="job now reveal">
           <div class="job-date">
             <span>02.2022 — <span data-en="Present">Nay</span></span>
             <span class="tag" data-en="Current">Hiện tại</span>
           </div>
           <div>
-            <h3>945 Design Construction Design Company Limited</h3>
+            <h3 class="h3"><span class="num">945</span> Design Construction Design Company Limited</h3>
             <p class="role">CEO · Interior designer</p>
           </div>
           <ul class="job-list">
@@ -305,7 +219,7 @@
         <article class="job reveal">
           <div class="job-date"><span>04.2021 — 02.2022</span></div>
           <div>
-            <h3>Vstudio Architecture Company Limited</h3>
+            <h3 class="h3">Vstudio Architecture Company Limited</h3>
             <p class="role">Senior interior designer · Interior shopdrawing</p>
           </div>
           <ul class="job-list">
@@ -317,7 +231,7 @@
         <article class="job reveal">
           <div class="job-date"><span>06.2019 — 04.2021</span></div>
           <div>
-            <h3>Tropical House</h3>
+            <h3 class="h3">Tropical House</h3>
             <p class="role">Interior designer · Team leader</p>
           </div>
           <ul class="job-list">
@@ -330,7 +244,7 @@
         <article class="job reveal">
           <div class="job-date"><span>05.2018 — 06.2019</span></div>
           <div>
-            <h3>WAYS Company Limited</h3>
+            <h3 class="h3">WAYS Company Limited</h3>
             <p class="role">Interior designer</p>
           </div>
           <ul class="job-list">
@@ -342,7 +256,7 @@
         <article class="job reveal">
           <div class="job-date"><span>04.2017 — 05.2018</span></div>
           <div>
-            <h3>DOCTOR HOUSE Technical Trading &amp; Services Company Limited</h3>
+            <h3 class="h3">DOCTOR HOUSE Technical Trading &amp; Services Company Limited</h3>
             <p class="role">Interior designer</p>
           </div>
           <ul class="job-list">
@@ -353,92 +267,55 @@
       </div>
     </section>
 
-    <!-- ═════════ EDUCATION & SKILLS ═════════ -->
-    <section id="skills" class="wrap">
+    <!-- ═════════ 04 · EDUCATION & SKILLS ═════════ -->
+    <section id="skills" class="section wrap">
       <div class="two">
-        <div class="edu reveal">
-          <div class="label"><span data-en="Education">Học vấn</span></div>
-          <div class="year">2013 — 2018</div>
-          <p class="big" data-en="Ho Chi Minh City University of Technology (HUTECH)">Trường Đại học Công nghệ TP. Hồ Chí Minh (HUTECH)</p>
-          <p class="meta" data-en="Major: Interior design">Chuyên ngành: Thiết kế nội thất</p>
-        </div>
         <div class="reveal">
-          <div class="label"><span data-en="Skills & software">Kỹ năng &amp; phần mềm</span></div>
+          <p class="eyebrow"><b>04</b><span data-en="Education">Học vấn</span></p>
+          <div class="edu">
+            <p class="year">2013 <span>—</span> 2018</p>
+            <p class="school" data-en="Ho Chi Minh City University of Technology (HUTECH)">Trường Đại học Công nghệ TP. Hồ Chí Minh (HUTECH)</p>
+            <p class="major" data-en="Major: Interior design">Chuyên ngành: Thiết kế nội thất</p>
+          </div>
+        </div>
+        <div class="reveal" style="--d:1">
+          <p class="eyebrow"><b>05</b><span data-en="Skills &amp; software">Kỹ năng &amp; phần mềm</span></p>
           <ul class="skills">
-            <li>Autodesk 3ds Max</li>
-            <li>Autodesk AutoCAD</li>
-            <li>SketchUp</li>
-            <li>V-Ray rendering</li>
-            <li>Corona rendering</li>
-            <li>Photoshop</li>
+            <li><span>Autodesk <span class="num">3</span>ds Max</span> <span data-en="3D modeling">Dựng hình 3D</span></li>
+            <li>Autodesk AutoCAD <span data-en="2D drafting">Bản vẽ 2D</span></li>
+            <li>SketchUp <span data-en="Concept modeling">Dựng ý tưởng</span></li>
+            <li>V-Ray <span>Rendering</span></li>
+            <li>Corona <span>Rendering</span></li>
+            <li>Photoshop <span data-en="Post-production">Hậu kỳ</span></li>
           </ul>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- ═════════ CONTACT ═════════ -->
+  <!-- ═════════ 06 · CONTACT ═════════ -->
   <section id="contact" class="contact">
     <div class="wrap">
-      <h2 class="h2" data-en="Let's shape<br>your space.">Cùng tạo nên<br>không gian của bạn.</h2>
-      <div class="links">
-        <a href="https://www.behance.net/tienvuid" target="_blank" rel="noopener">Behance <small>behance.net/tienvuid ↗</small></a>
-        <a href="https://facebook.com/tienvid" target="_blank" rel="noopener">Facebook <small>facebook.com/tienvid ↗</small></a>
-        <!-- Muốn thêm email / số điện thoại: bỏ dấu comment dòng dưới và sửa lại
-        <a href="mailto:email-cua-ban@gmail.com">Email <small>email-cua-ban@gmail.com ↗</small></a>
-        <a href="tel:+84900000000">Điện thoại <small>0900 000 000 ↗</small></a>
+      <p class="eyebrow reveal"><b>06</b><span data-en="Contact">Liên hệ</span></p>
+      <h2 class="h2 reveal" data-en="Let's shape<br><em>your space.</em>">Cùng tạo nên<br><em>không gian của bạn.</em></h2>
+      <div class="links reveal">
+        <a href="https://www.behance.net/tienvuid" target="_blank" rel="noopener">Behance
+          <small><span>behance.net/tienvuid</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M3 13L13 3M5 3h8v8"/></svg></small></a>
+        <a href="https://facebook.com/tienvid" target="_blank" rel="noopener">Facebook
+          <small><span>facebook.com/tienvid</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M3 13L13 3M5 3h8v8"/></svg></small></a>
+        <!-- Muốn thêm email / số điện thoại: bỏ dấu comment và sửa lại
+        <a href="mailto:email-cua-ban@gmail.com">Email
+          <small><span>email-cua-ban@gmail.com</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M3 13L13 3M5 3h8v8"/></svg></small></a>
+        <a href="tel:+84900000000"><span data-en="Phone">Điện thoại</span>
+          <small><span>0900 000 000</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M3 13L13 3M5 3h8v8"/></svg></small></a>
         -->
       </div>
       <footer>
         <span>© <span id="year">2026</span> Vũ Quang Tiến</span>
-        <span data-en="Interior designer · CEO, 945 Design">Interior designer · CEO, 945 Design</span>
+        <span>Interior designer · CEO, 945 Design</span>
+        <a href="#top" data-en="Back to top ↑">Lên đầu trang ↑</a>
       </footer>
     </div>
   </section>
-
-  <script>
-    (function () {
-      var root = document.documentElement;
-      root.classList.add('js');
-
-      /* Năm hiện tại + số năm kinh nghiệm tự cập nhật */
-      var now = new Date();
-      document.getElementById('year').textContent = now.getFullYear();
-      document.querySelectorAll('[data-years-since]').forEach(function (el) {
-        var p = el.getAttribute('data-years-since').split('-');
-        var months = (now.getFullYear() - +p[0]) * 12 + (now.getMonth() + 1 - +p[1]);
-        el.textContent = Math.max(0, Math.floor(months / 12));
-      });
-
-      /* Chuyển đổi Tiếng Việt / English: nội dung gốc trong HTML là tiếng Việt,
-         bản tiếng Anh nằm trong thuộc tính data-en */
-      var items = document.querySelectorAll('[data-en]');
-      items.forEach(function (el) { el.setAttribute('data-vi', el.innerHTML); });
-      var buttons = document.querySelectorAll('.lang button');
-      function setLang(lang) {
-        items.forEach(function (el) { el.innerHTML = el.getAttribute(lang === 'en' ? 'data-en' : 'data-vi'); });
-        root.lang = lang;
-        buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
-        try { localStorage.setItem('lang', lang); } catch (e) {}
-      }
-      buttons.forEach(function (b) { b.addEventListener('click', function () { setLang(b.dataset.lang); }); });
-      var saved = null;
-      try { saved = localStorage.getItem('lang'); } catch (e) {}
-      if (saved === 'en') setLang('en');
-
-      /* Hiện dần khi cuộn tới */
-      var els = document.querySelectorAll('.reveal');
-      if ('IntersectionObserver' in window) {
-        var io = new IntersectionObserver(function (entries) {
-          entries.forEach(function (en) {
-            if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
-          });
-        }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
-        els.forEach(function (el) { io.observe(el); });
-      } else {
-        els.forEach(function (el) { el.classList.add('in'); });
-      }
-    })();
-  </script>
 </body>
 </html>
