@@ -199,14 +199,17 @@
       z-index: 2;
     }
 
+    /* Extra room above and below so accents and letter tails (g, y, p) are not clipped */
     .line-mask {
       display: block;
       overflow: hidden;
+      padding: 0.1em 0 0.18em;
+      margin: -0.1em 0 -0.18em;
     }
 
     .line-inner {
       display: block;
-      transform: translateY(110%);
+      transform: translateY(135%);
     }
 
     .hero-line-1 {
@@ -218,7 +221,7 @@
     }
 
     @keyframes uncoverLine {
-      from { transform: translateY(110%); }
+      from { transform: translateY(135%); }
       to { transform: translateY(0); }
     }
 
