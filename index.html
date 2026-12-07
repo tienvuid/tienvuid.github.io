@@ -77,7 +77,7 @@
     .hero {
       position: relative;
       width: 100%;
-      height: 55vw;
+      height: min(55vw, 88vh);
       background-color: var(--bg-hero);
       color: var(--ink-fallback);
       overflow: hidden;
@@ -130,10 +130,10 @@
     }
 
     .header-mark {
-      font-size: 1.597vw;
-      line-height: 1.944vw;
+      font-size: clamp(16px, 1.597vw, 21px);
+      line-height: 1.217;
       font-weight: 300;
-      letter-spacing: -0.0625vw;
+      letter-spacing: -0.039em;
       color: var(--on-photo-header);
     }
 
@@ -142,10 +142,10 @@
       flex-direction: column;
       align-items: flex-end;
       min-height: 44px;
-      font-size: 1.597vw;
-      line-height: 1.944vw;
+      font-size: clamp(16px, 1.597vw, 21px);
+      line-height: 1.217;
       font-weight: 300;
-      letter-spacing: -0.0625vw;
+      letter-spacing: -0.039em;
       color: var(--on-photo-header);
     }
 
@@ -177,7 +177,7 @@
     }
 
     .menu-arrow {
-      font-size: 1.528vw;
+      font-size: clamp(16px, 1.528vw, 21px);
       line-height: 1;
       font-weight: 300;
       margin-top: 0.972vw;
@@ -188,12 +188,12 @@
       position: absolute;
       left: 10%;
       width: 80%;
-      bottom: 17.986vw;
+      bottom: 32%;
       text-align: center;
-      font-size: 5.625vw;
-      line-height: 5.903vw;
+      font-size: clamp(35px, 4.388vw, 63px);
+      line-height: 1.049;
       font-weight: 300;
-      letter-spacing: -0.222vw;
+      letter-spacing: -0.039em;
       color: var(--on-photo-hero);
       text-shadow: 0 2px 28px rgba(28, 26, 22, 0.45);
       z-index: 2;
@@ -233,14 +233,13 @@
     /* Introduction */
     .introduction {
       position: relative;
-      min-height: 67.986vw;
-      padding: 6.806vw 3.333vw 0;
+      padding: 5.5vw 3.333vw 0;
       background-color: var(--bg-paper);
     }
 
     .section-label {
-      font-size: 0.833vw;
-      line-height: 1.111vw;
+      font-size: clamp(12px, 0.833vw, 13px);
+      line-height: 1.334;
       font-weight: 300;
       text-transform: uppercase;
       color: var(--muted-label);
@@ -257,13 +256,13 @@
     }
 
     .intro-statement {
-      margin-top: 37.986vw;
+      margin-top: 6vw;
       margin-left: calc(32% - 3.333vw);
       max-width: 65vw;
-      font-size: 3.681vw;
-      line-height: 4.236vw;
+      font-size: clamp(23px, 2.871vw, 41px);
+      line-height: 1.151;
       font-weight: 400;
-      letter-spacing: -0.139vw;
+      letter-spacing: -0.038em;
       color: var(--ink);
     }
 
@@ -283,9 +282,8 @@
     /* Projects */
     .projects {
       position: relative;
-      min-height: 82.986vw;
-      padding-top: 17.5vw;
-      padding-bottom: 12.014vw;
+      padding-top: 7vw;
+      padding-bottom: 6vw;
       display: flex;
       align-items: flex-start;
     }
@@ -298,7 +296,7 @@
     .project-right {
       width: 42.986vw;
       margin-left: 17.014vw;
-      margin-top: 25vw;
+      margin-top: 12vw;
     }
 
     .project-frame {
@@ -342,8 +340,8 @@
 
     .project-caption {
       margin-top: 0.972vw;
-      font-size: 1.111vw;
-      line-height: 2.014vw;
+      font-size: clamp(15px, 1.111vw, 17px);
+      line-height: 1.813;
       font-weight: 300;
       color: var(--ink);
       opacity: 0;
@@ -371,14 +369,14 @@
     }
 
     .project-name {
-      font-size: 1.944vw;
-      line-height: 2.361vw;
+      font-size: clamp(18px, 1.516vw, 22px);
+      line-height: 1.215;
       font-weight: 300;
-      letter-spacing: -0.05vw;
+      letter-spacing: -0.026em;
     }
 
     .project-more {
-      font-size: 0.833vw;
+      font-size: clamp(12px, 0.833vw, 13px);
       text-transform: uppercase;
       letter-spacing: 0.04em;
       color: var(--ink-soft);
@@ -406,8 +404,8 @@
     }
 
     .more-all {
-      font-size: 1.111vw;
-      line-height: 2.014vw;
+      font-size: clamp(15px, 1.111vw, 17px);
+      line-height: 1.813;
       font-weight: 300;
     }
 
@@ -435,8 +433,8 @@
 
     .work-name {
       margin-top: 0.694vw;
-      font-size: 1.111vw;
-      line-height: 2.014vw;
+      font-size: clamp(15px, 1.111vw, 17px);
+      line-height: 1.813;
       font-weight: 300;
     }
 
@@ -466,15 +464,15 @@
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
-      margin-bottom: 5.556vw;
+      margin-bottom: 3.5vw;
     }
 
     .section-title {
       width: 62%;
-      font-size: 3.681vw;
-      line-height: 4.236vw;
+      font-size: clamp(23px, 2.871vw, 41px);
+      line-height: 1.151;
       font-weight: 400;
-      letter-spacing: -0.139vw;
+      letter-spacing: -0.038em;
       color: var(--ink);
     }
 
@@ -493,25 +491,25 @@
     .xp-date,
     .xp-role,
     .xp-duties li {
-      font-size: 1.111vw;
-      line-height: 2.014vw;
+      font-size: clamp(15px, 1.111vw, 17px);
+      line-height: 1.813;
       font-weight: 300;
     }
 
     .xp-current {
       display: block;
-      font-size: 0.833vw;
-      line-height: 1.528vw;
+      font-size: clamp(12px, 0.833vw, 13px);
+      line-height: 1.834;
       letter-spacing: 0.08em;
       color: var(--ink-soft);
     }
 
     .xp-company {
       padding-right: 2.222vw;
-      font-size: 1.944vw;
-      line-height: 2.361vw;
+      font-size: clamp(18px, 1.516vw, 22px);
+      line-height: 1.215;
       font-weight: 300;
-      letter-spacing: -0.05vw;
+      letter-spacing: -0.026em;
     }
 
     .xp-role {
@@ -539,7 +537,7 @@
     .credentials {
       display: grid;
       grid-template-columns: 38% 62%;
-      padding: 11.111vw 3.333vw 0;
+      padding: 7vw 3.333vw 0;
       background-color: var(--bg-paper);
     }
 
@@ -555,24 +553,24 @@
 
     .edu-years {
       white-space: nowrap;
-      font-size: 4.444vw;
+      font-size: clamp(28px, 3.466vw, 50px);
       line-height: 1;
       font-weight: 300;
-      letter-spacing: -0.222vw;
+      letter-spacing: -0.05em;
     }
 
     .edu-school {
       margin-top: 2.014vw;
-      font-size: 1.944vw;
-      line-height: 2.361vw;
+      font-size: clamp(18px, 1.516vw, 22px);
+      line-height: 1.215;
       font-weight: 300;
-      letter-spacing: -0.05vw;
+      letter-spacing: -0.026em;
     }
 
     .edu-major {
       margin-top: 0.556vw;
-      font-size: 1.111vw;
-      line-height: 2.014vw;
+      font-size: clamp(15px, 1.111vw, 17px);
+      line-height: 1.813;
       font-weight: 300;
       color: var(--ink-soft);
     }
@@ -595,15 +593,15 @@
     }
 
     .skill-name {
-      font-size: 2.222vw;
-      line-height: 2.639vw;
+      font-size: clamp(18px, 1.733vw, 25px);
+      line-height: 1.188;
       font-weight: 300;
-      letter-spacing: -0.07vw;
+      letter-spacing: -0.032em;
     }
 
     .skill-use {
-      font-size: 0.833vw;
-      line-height: 1.111vw;
+      font-size: clamp(12px, 0.833vw, 13px);
+      line-height: 1.334;
       font-weight: 300;
       text-transform: uppercase;
       letter-spacing: 0.04em;
@@ -627,26 +625,25 @@
     .expertise li {
       padding: 0.417vw 0.972vw;
       border: 1px solid var(--rule);
-      font-size: 0.972vw;
-      line-height: 1.528vw;
+      font-size: clamp(12px, 0.972vw, 13px);
+      line-height: 1.572;
       font-weight: 300;
     }
 
     /* Philosophy */
     .philosophy {
-      min-height: 42.014vw;
-      padding: 7.986vw 3.333vw 0;
+      padding: 8vw 3.333vw;
       text-align: center;
       background-color: var(--bg-paper);
     }
 
     .philosophy-question {
-      margin-top: 7.986vw;
+      margin-top: 3vw;
       font-family: 'Tinos', Georgia, serif;
-      font-size: 3.194vw;
-      line-height: 3.611vw;
+      font-size: clamp(20px, 2.491vw, 36px);
+      line-height: 1.131;
       font-weight: 400;
-      letter-spacing: -0.083vw;
+      letter-spacing: -0.026em;
       color: var(--ink);
       opacity: 0;
       transform: translateY(12px);
@@ -662,7 +659,7 @@
     .contact-band {
       position: relative;
       width: 100%;
-      height: 36vw;
+      height: clamp(300px, 30vw, 480px);
       background-color: var(--ink);
       overflow: hidden;
     }
@@ -685,7 +682,7 @@
     .contact-link {
       position: absolute;
       left: 3.333vw;
-      bottom: 8.333vw;
+      bottom: 22%;
       display: inline-flex;
       align-items: flex-start;
       color: var(--on-photo-contact);
@@ -693,10 +690,10 @@
     }
 
     .contact-heading {
-      font-size: 4.792vw;
-      line-height: 5.486vw;
+      font-size: clamp(30px, 3.738vw, 54px);
+      line-height: 1.145;
       font-weight: 300;
-      letter-spacing: -0.153vw;
+      letter-spacing: -0.032em;
       color: var(--on-photo-contact);
     }
 
@@ -704,7 +701,7 @@
       display: inline-block;
       margin-left: 3.333vw;
       margin-top: 0.972vw;
-      font-size: 4.375vw;
+      font-size: clamp(27px, 3.413vw, 49px);
       line-height: 1;
       font-weight: 300;
       color: var(--on-photo-contact);
@@ -724,8 +721,7 @@
     /* Footer */
     .footer {
       position: relative;
-      min-height: 45.972vw;
-      padding: 2.014vw 3.333vw 7.986vw;
+      padding: 4vw 3.333vw 4vw;
       background-color: var(--bg-paper);
       display: flex;
       flex-direction: column;
@@ -747,14 +743,14 @@
 
     .footer-col-mark {
       width: 100%;
-      padding-top: 6.944vw;
+      padding-top: 4vw;
       display: flex;
       justify-content: flex-start;
     }
 
     .footer-heading {
-      font-size: 1.111vw;
-      line-height: 2.014vw;
+      font-size: clamp(15px, 1.111vw, 17px);
+      line-height: 1.813;
       font-weight: 300;
       text-transform: uppercase;
       color: var(--ink);
@@ -766,8 +762,8 @@
     }
 
     .footer-links li {
-      font-size: 1.111vw;
-      line-height: 2.014vw;
+      font-size: clamp(15px, 1.111vw, 17px);
+      line-height: 1.813;
       font-weight: 300;
       color: var(--ink);
     }
@@ -778,26 +774,26 @@
     }
 
     .footer-wordmark {
-      font-size: 10.208vw;
-      line-height: 10.208vw;
+      font-size: clamp(64px, 7.962vw, 115px);
+      line-height: 1;
       font-weight: 400;
-      letter-spacing: -0.2vw;
+      letter-spacing: -0.02em;
       color: var(--ink);
       white-space: nowrap;
       transition: letter-spacing 1200ms cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     .footer-wordmark.is-visible {
-      letter-spacing: -0.549vw;
+      letter-spacing: -0.054em;
     }
 
     .footer-closing {
-      margin-top: 12vw;
+      margin-top: 3vw;
       margin-left: calc(38% - 3.333vw);
-      font-size: 1.528vw;
-      line-height: 1.875vw;
+      font-size: clamp(16px, 1.528vw, 21px);
+      line-height: 1.227;
       font-weight: 300;
-      letter-spacing: -0.049vw;
+      letter-spacing: -0.032em;
       color: var(--ink);
     }
 
@@ -858,9 +854,9 @@
 
       .section-title {
         width: 100%;
-        font-size: 34px;
+        font-size: 27px;
         line-height: 1.15;
-        letter-spacing: -1.2px;
+        letter-spacing: -0.8px;
       }
 
       .xp-row {
@@ -903,7 +899,7 @@
       .credentials {
         grid-template-columns: 1fr;
         row-gap: 72px;
-        padding: 96px 20px 0;
+        padding: 72px 20px 0;
       }
 
       .cred-col:first-child {
@@ -916,8 +912,8 @@
       }
 
       .edu-years {
-        font-size: 48px;
-        letter-spacing: -2px;
+        font-size: 40px;
+        letter-spacing: -1.5px;
       }
 
       .edu-school {
@@ -986,13 +982,31 @@
       }
 
       .intro-statement {
-        margin-top: 100px;
-        margin-bottom: 100px;
+        margin-top: 40px;
+        margin-bottom: 56px;
         margin-left: 0;
         max-width: 100%;
-        font-size: 38px;
+        font-size: 27px;
         line-height: 1.15;
         letter-spacing: -1.5px;
+      }
+
+      /* On phones the intro flows as one paragraph and fades in */
+      .intro-statement {
+        opacity: 0;
+        transition: opacity 700ms ease;
+      }
+
+      .intro-statement.is-visible {
+        opacity: 1;
+      }
+
+      .intro-statement .line-mask,
+      .intro-statement .line-inner {
+        display: inline;
+        padding: 0;
+        margin: 0;
+        transform: none;
       }
 
       .projects {
@@ -1028,12 +1042,12 @@
 
       .philosophy {
         min-height: auto;
-        padding: 60px 20px 100px;
+        padding: 56px 20px 64px;
       }
 
       .philosophy-question {
-        margin-top: 48px;
-        font-size: 30px;
+        margin-top: 28px;
+        font-size: 24px;
         line-height: 1.2;
         letter-spacing: -0.8px;
       }
@@ -1049,7 +1063,7 @@
       }
 
       .contact-heading {
-        font-size: 42px;
+        font-size: 34px;
         line-height: 1.12;
         letter-spacing: -1.4px;
       }
@@ -1057,7 +1071,7 @@
       .contact-arrow {
         margin-left: 20px;
         margin-top: 6px;
-        font-size: 38px;
+        font-size: 30px;
       }
 
       .footer {
@@ -1144,7 +1158,7 @@
       }
 
       .footer-wordmark {
-        letter-spacing: -0.549vw;
+        letter-spacing: -0.054em;
       }
 
       .contact-img-wrap {
