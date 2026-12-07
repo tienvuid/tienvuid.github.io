@@ -659,8 +659,8 @@
     .contact-band {
       position: relative;
       width: 100%;
-      height: clamp(300px, 30vw, 480px);
-      background-color: var(--ink);
+      height: clamp(280px, 26vw, 460px);
+      background-color: #2b261e;
       overflow: hidden;
     }
 
@@ -676,6 +676,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: right center;
       transition: filter 400ms ease;
     }
 
@@ -705,13 +706,13 @@
       line-height: 1;
       font-weight: 300;
       color: var(--on-photo-contact);
-      transform: rotate(-45deg);
+      transform: none;
       transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     .contact-band:hover .contact-arrow,
     .contact-link:focus-visible .contact-arrow {
-      transform: rotate(-45deg) translate(4px, -4px);
+      transform: translateX(6px);
     }
 
     .contact-band:hover .contact-img {
@@ -1053,7 +1054,19 @@
       }
 
       .contact-band {
-        height: 420px;
+        height: 340px;
+      }
+
+      .contact-img {
+        object-position: 80% center;
+      }
+
+      /* Darken the lower part so the heading stays readable over the light wall */
+      .contact-img-wrap::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(to top, rgba(43, 38, 30, 0.85) 0%, rgba(43, 38, 30, 0.35) 55%, rgba(43, 38, 30, 0) 100%);
       }
 
       .contact-link {
@@ -1365,9 +1378,12 @@
     </section>
 
     <section class="contact-band" id="contact">
+      <div class="contact-img-wrap">
+        <img class="contact-img" src="images/contact.webp" alt="" loading="lazy">
+      </div>
       <a href="mailto:tienvu.id@gmail.com" class="contact-link">
         <span class="contact-heading">Let's work together</span>
-        <span class="contact-arrow" aria-hidden="true">↗</span>
+        <span class="contact-arrow" aria-hidden="true">→</span>
       </a>
     </section>
   </main>
@@ -1399,7 +1415,7 @@
       <div class="footer-col-contact">
         <h3 class="footer-heading">CONTACT</h3>
         <ul class="footer-links">
-          <li><a href="tel:+84902811258" class="footer-link">+84 902 811 258</a></li>
+          <li><a href="tel:+84966579250" class="footer-link">0966 579 250</a></li>
           <li><a href="mailto:tienvu.id@gmail.com" class="footer-link">tienvu.id@gmail.com</a></li>
         </ul>
       </div>
