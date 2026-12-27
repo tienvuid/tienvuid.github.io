@@ -4,1485 +4,840 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Vũ Quang Tiến — Interior Design</title>
-  <meta name="description" content="Vũ Quang Tiến — Interior designer, CEO tại 945 Design. Thiết kế nội thất nhà ở, căn hộ, văn phòng từ năm 2017.">
-  <meta name="theme-color" content="#EEEAE3">
+  <meta name="description" content="Vũ Quang Tiến — freelance interior designer. Selected works and work experience since 2017.">
+  <meta name="theme-color" content="#EAE3D9">
 
   <!-- Khi chia sẻ link lên Facebook / Zalo sẽ hiện ảnh + tiêu đề này -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Vũ Quang Tiến — Interior Designer">
-  <meta property="og:description" content="Thiết kế những không gian đáng sống. Portfolio & kinh nghiệm làm việc.">
+  <meta property="og:title" content="Vũ Quang Tiến — Interior Design">
+  <meta property="og:description" content="Selected works and work experience of interior designer Vũ Quang Tiến.">
   <meta property="og:url" content="https://tienvuid.github.io/">
   <meta property="og:image" content="https://tienvuid.github.io/og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%233A2217'/%3E%3Cpath d='M9.5 25V15a6.5 6.5 0 0 1 13 0v10z' fill='%23EEEAE3'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%233A2A20'/%3E%3Crect x='7.5' y='7.5' width='17' height='17' fill='none' stroke='%23EAE3D9' stroke-width='1.4'/%3E%3Cpath d='M7.5 24.5L24.5 7.5' stroke='%23EAE3D9' stroke-width='1.4'/%3E%3C/svg%3E">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400&family=Tinos:wght@400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
   <style>
     :root {
-      --bg-paper: #f7f5f0;
-      --bg-hero: #aaa79e;
-      --bg-project: #c2bdb3;
-      --bg-contact: #b5b0a3;
-      --ink: #292925;
-      --ink-fallback: #5a5850;
-      --on-photo-header: #d5d0c3;
-      --on-photo-hero: #e2ddd2;
-      --on-photo-contact: #e6e1d7;
-      --muted-label: #aaa79f;
-      --muted-year: #aaa69d;
-      --ink-soft: #6f6b62;
-      --rule: rgba(41, 41, 37, 0.16);
+      --bg: #EAE3D9;
+      --bg-soft: #E1D9CC;
+      --ink: #2A2019;
+      --muted: #756B61;
+      --line: rgba(42, 32, 25, .16);
+      --brown: #3A2A20;
+      --pad: clamp(20px, 3.2vw, 44px);
+      --serif: "Cormorant Garamond", "Cormorant", Georgia, "Times New Roman", serif;
+      --sans: "Inter", "Helvetica Neue", Arial, sans-serif;
     }
-
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      background-color: var(--bg-paper);
-      color: var(--ink);
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
     body {
-      background-color: var(--bg-paper);
+      background-color: var(--bg);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .27 0 0 0 0 .2 0 0 0 0 .14 .42 0 0 0 -.14'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
       color: var(--ink);
+      font-family: var(--sans);
+      font-size: 15px; line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      font-variant-numeric: lining-nums;
       overflow-x: hidden;
-      width: 100%;
     }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    img {
-      display: block;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      border-radius: 0;
-    }
-
-    /* Hero */
-    .hero {
-      position: relative;
-      width: 100%;
-      height: min(55vw, 88vh);
-      background-color: var(--bg-hero);
-      color: var(--ink-fallback);
-      overflow: hidden;
-    }
-
-    .hero-img-wrap {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      overflow: hidden;
-    }
-
-    /* Soft shade so the light headline stays readable on bright photos */
-    .hero-img-wrap::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background:
-        linear-gradient(to bottom, rgba(28, 26, 22, 0.35) 0%, rgba(28, 26, 22, 0) 22%),
-        radial-gradient(ellipse 60% 45% at 50% 50%, rgba(28, 26, 22, 0.5) 0%, rgba(28, 26, 22, 0) 100%),
-        rgba(28, 26, 22, 0.12);
-      pointer-events: none;
-    }
-
-    .hero-img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transform: scale(1.04);
-      animation: heroSettle 1400ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
-    }
-
-    @keyframes heroSettle {
-      from { transform: scale(1.04); }
-      to { transform: scale(1); }
-    }
-
-    .header {
-      position: absolute;
-      top: 3.472vw;
-      left: 3.333vw;
-      right: 3.333vw;
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      z-index: 2;
-      opacity: 0;
-      animation: fadeIn 500ms ease forwards 900ms;
-    }
-
-    .header-mark {
-      font-size: clamp(16px, 1.597vw, 21px);
-      line-height: 1.217;
-      font-weight: 300;
-      letter-spacing: -0.039em;
-      color: var(--on-photo-header);
-    }
-
-    .menu-link {
-      display: inline-flex;
-      flex-direction: column;
-      align-items: flex-end;
-      min-height: 44px;
-      font-size: clamp(16px, 1.597vw, 21px);
-      line-height: 1.217;
-      font-weight: 300;
-      letter-spacing: -0.039em;
-      color: var(--on-photo-header);
-    }
-
-    .menu-text {
-      position: relative;
-      display: inline-block;
-    }
-
-    .menu-text::after,
-    .footer-link::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      bottom: 0.15em;
-      width: 100%;
-      height: 1px;
-      background-color: currentColor;
-      transform: scaleX(0);
-      transform-origin: right center;
-      transition: transform 200ms ease;
-    }
-
-    .menu-link:hover .menu-text::after,
-    .menu-link:focus-visible .menu-text::after,
-    .footer-link:hover::after,
-    .footer-link:focus-visible::after {
-      transform: scaleX(1);
-      transform-origin: left center;
-    }
-
-    .menu-arrow {
-      font-size: clamp(16px, 1.528vw, 21px);
-      line-height: 1;
-      font-weight: 300;
-      margin-top: 0.972vw;
-      color: var(--on-photo-header);
-    }
-
-    .hero-headline {
-      position: absolute;
-      left: 10%;
-      width: 80%;
-      bottom: 32%;
-      text-align: center;
-      font-size: clamp(35px, 4.388vw, 63px);
-      line-height: 1.049;
-      font-weight: 300;
-      letter-spacing: -0.039em;
-      color: var(--on-photo-hero);
-      text-shadow: 0 2px 28px rgba(28, 26, 22, 0.45);
-      z-index: 2;
-    }
-
-    /* Extra room above and below so accents and letter tails (g, y, p) are not clipped */
-    .line-mask {
-      display: block;
-      overflow: hidden;
-      padding: 0.1em 0 0.18em;
-      margin: -0.1em 0 -0.18em;
-    }
-
-    .line-inner {
-      display: block;
-      transform: translateY(135%);
-    }
-
-    .hero-line-1 {
-      animation: uncoverLine 900ms cubic-bezier(0.16, 1, 0.3, 1) forwards 300ms;
-    }
-
-    .hero-line-2 {
-      animation: uncoverLine 900ms cubic-bezier(0.16, 1, 0.3, 1) forwards 460ms;
-    }
-
-    @keyframes uncoverLine {
-      from { transform: translateY(135%); }
-      to { transform: translateY(0); }
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; }
-      to { opacity: 1; }
-    }
-
-    /* Introduction */
-    .introduction {
-      position: relative;
-      padding: 5.5vw 3.333vw 0;
-      background-color: var(--bg-paper);
-    }
-
-    .section-label {
-      font-size: clamp(12px, 0.833vw, 13px);
-      line-height: 1.334;
-      font-weight: 300;
-      text-transform: uppercase;
-      color: var(--muted-label);
-      letter-spacing: 0.02em;
-    }
-
-    .intro-label {
-      opacity: 0;
-      transition: opacity 400ms ease;
-    }
-
-    .intro-label.is-visible {
-      opacity: 1;
-    }
-
-    .intro-statement {
-      margin-top: 6vw;
-      margin-left: calc(32% - 3.333vw);
-      max-width: 65vw;
-      font-size: clamp(23px, 2.871vw, 41px);
-      line-height: 1.151;
-      font-weight: 400;
-      letter-spacing: -0.038em;
-      color: var(--ink);
-    }
-
-    .intro-statement .line-inner {
-      transition: transform 700ms cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    .intro-statement.is-visible .line-inner {
-      transform: translateY(0);
-    }
-
-    .intro-statement.is-visible .line-mask:nth-child(1) .line-inner { transition-delay: 0ms; }
-    .intro-statement.is-visible .line-mask:nth-child(2) .line-inner { transition-delay: 100ms; }
-    .intro-statement.is-visible .line-mask:nth-child(3) .line-inner { transition-delay: 200ms; }
-    .intro-statement.is-visible .line-mask:nth-child(4) .line-inner { transition-delay: 300ms; }
-
-    /* Projects */
-    .projects {
-      position: relative;
-      padding-top: 7vw;
-      padding-bottom: 6vw;
-      display: flex;
-      align-items: flex-start;
-    }
-
-    .project-left {
-      width: 32.986vw;
-      margin-left: 0;
-    }
-
-    .project-right {
-      width: 42.986vw;
-      margin-left: 17.014vw;
-      margin-top: 12vw;
-    }
-
-    .project-frame {
-      position: relative;
-      width: 100%;
-      overflow: hidden;
-      background-color: var(--bg-project);
-    }
-
-    .project-left .project-frame {
-      height: 40vw;
-    }
-
-    .project-right .project-frame {
-      height: 25.764vw;
-    }
-
-    .project-reveal {
-      width: 100%;
-      height: 100%;
-      clip-path: inset(100% 0 0 0);
-      transition: clip-path 900ms cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    .project-left.is-visible .project-reveal {
-      clip-path: inset(0 0 0 0);
-    }
-
-    .project-right.is-visible .project-reveal {
-      clip-path: inset(0 0 0 0);
-      transition-delay: 250ms;
-    }
-
-    .project-frame img {
-      transition: transform 600ms cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    .project-frame:hover img {
-      transform: scale(1.02);
-    }
-
-    .project-caption {
-      margin-top: 0.972vw;
-      font-size: clamp(15px, 1.111vw, 17px);
-      line-height: 1.813;
-      font-weight: 300;
-      color: var(--ink);
-      opacity: 0;
-      transition: opacity 400ms ease;
-    }
-
-    .project-left .project-caption {
-      padding-left: 3.333vw;
-    }
-
-    .project-left.is-visible .project-caption {
-      opacity: 1;
-      transition-delay: 200ms;
-    }
-
-    .project-right.is-visible .project-caption {
-      opacity: 1;
-      transition-delay: 450ms;
-    }
-
-    .project-link {
-      display: inline-flex;
-      align-items: baseline;
-      gap: 1.111vw;
-    }
-
-    .project-name {
-      font-size: clamp(18px, 1.516vw, 22px);
-      line-height: 1.215;
-      font-weight: 300;
-      letter-spacing: -0.026em;
-    }
-
-    .project-more {
-      font-size: clamp(12px, 0.833vw, 13px);
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--ink-soft);
-      transition: color 200ms ease;
-    }
-
-    .project-link:hover .project-more,
-    .project-link:focus-visible .project-more {
-      color: var(--ink);
-    }
-
-    /* More work */
-    .more-work {
-      padding: 0 3.333vw;
-      background-color: var(--bg-paper);
-    }
-
-    .more-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      padding-top: 1.389vw;
-      margin-bottom: 2.014vw;
-      border-top: 1px solid var(--ink);
-    }
-
-    .more-all {
-      font-size: clamp(15px, 1.111vw, 17px);
-      line-height: 1.813;
-      font-weight: 300;
-    }
-
-    .work-grid {
-      list-style: none;
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 1.667vw;
-    }
-
-    .work-frame {
-      aspect-ratio: 808 / 632;
-      overflow: hidden;
-      background-color: var(--bg-project);
-    }
-
-    .work-frame img {
-      transition: transform 600ms cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    .work-item a:hover img,
-    .work-item a:focus-visible img {
-      transform: scale(1.03);
-    }
-
-    .work-name {
-      margin-top: 0.694vw;
-      font-size: clamp(15px, 1.111vw, 17px);
-      line-height: 1.813;
-      font-weight: 300;
-    }
-
-    .work-name span {
-      color: var(--ink-soft);
-    }
-
-    /* Shared reveal */
-    .reveal {
-      opacity: 0;
-      transform: translateY(12px);
-      transition: opacity 800ms ease, transform 800ms cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    .reveal.is-visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    /* Experience */
-    .experience {
-      padding: 7.986vw 3.333vw 0;
-      background-color: var(--bg-paper);
-    }
-
-    .section-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      margin-bottom: 3.5vw;
-    }
-
-    .section-title {
-      width: 62%;
-      font-size: clamp(23px, 2.871vw, 41px);
-      line-height: 1.151;
-      font-weight: 400;
-      letter-spacing: -0.038em;
-      color: var(--ink);
-    }
-
-    .xp-list {
-      list-style: none;
-      border-top: 1px solid var(--ink);
-    }
-
-    .xp-row {
-      display: grid;
-      grid-template-columns: 38% 31% 31%;
-      padding: 2.014vw 0 2.778vw;
-      border-bottom: 1px solid var(--rule);
-    }
-
-    .xp-date,
-    .xp-role,
-    .xp-duties li {
-      font-size: clamp(15px, 1.111vw, 17px);
-      line-height: 1.813;
-      font-weight: 300;
-    }
-
-    .xp-current {
-      display: block;
-      font-size: clamp(12px, 0.833vw, 13px);
-      line-height: 1.834;
-      letter-spacing: 0.08em;
-      color: var(--ink-soft);
-    }
-
-    .xp-company {
-      padding-right: 2.222vw;
-      font-size: clamp(18px, 1.516vw, 22px);
-      line-height: 1.215;
-      font-weight: 300;
-      letter-spacing: -0.026em;
-    }
-
-    .xp-role {
-      margin-top: 0.556vw;
-      color: var(--ink-soft);
-    }
-
-    .xp-duties {
-      list-style: none;
-    }
-
-    .xp-duties li {
-      position: relative;
-      padding-left: 1.389vw;
-    }
-
-    .xp-duties li::before {
-      content: "—";
-      position: absolute;
-      left: 0;
-      color: var(--ink-soft);
-    }
-
-    /* Education + Skills */
-    .credentials {
-      display: grid;
-      grid-template-columns: 38% 62%;
-      padding: 7vw 3.333vw 0;
-      background-color: var(--bg-paper);
-    }
-
-    .cred-col:first-child {
-      padding-right: 4.444vw;
-    }
-
-    .cred-col > .section-label {
-      padding-bottom: 1.389vw;
-      margin-bottom: 2.014vw;
-      border-bottom: 1px solid var(--ink);
-    }
-
-    .edu-years {
-      white-space: nowrap;
-      font-size: clamp(28px, 3.466vw, 50px);
-      line-height: 1;
-      font-weight: 300;
-      letter-spacing: -0.05em;
-    }
-
-    .edu-school {
-      margin-top: 2.014vw;
-      font-size: clamp(18px, 1.516vw, 22px);
-      line-height: 1.215;
-      font-weight: 300;
-      letter-spacing: -0.026em;
-    }
-
-    .edu-major {
-      margin-top: 0.556vw;
-      font-size: clamp(15px, 1.111vw, 17px);
-      line-height: 1.813;
-      font-weight: 300;
-      color: var(--ink-soft);
-    }
-
-    .skill-list {
-      list-style: none;
-    }
-
-    .skill-list li {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 2vw;
-      padding: 1.111vw 0;
-      border-bottom: 1px solid var(--rule);
-    }
-
-    .skill-list li:first-child {
-      padding-top: 0;
-    }
-
-    .skill-name {
-      font-size: clamp(18px, 1.733vw, 25px);
-      line-height: 1.188;
-      font-weight: 300;
-      letter-spacing: -0.032em;
-    }
-
-    .skill-use {
-      font-size: clamp(12px, 0.833vw, 13px);
-      line-height: 1.334;
-      font-weight: 300;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--ink-soft);
-    }
-
-    .cred-col > .sub-label {
-      margin-top: 3.472vw;
-      padding-bottom: 0;
-      border-bottom: 0;
-      margin-bottom: 1.389vw;
-    }
-
-    .expertise {
-      list-style: none;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.556vw;
-    }
-
-    .expertise li {
-      padding: 0.417vw 0.972vw;
-      border: 1px solid var(--rule);
-      font-size: clamp(12px, 0.972vw, 13px);
-      line-height: 1.572;
-      font-weight: 300;
-    }
-
-    /* Philosophy */
-    .philosophy {
-      padding: 8vw 3.333vw;
-      text-align: center;
-      background-color: var(--bg-paper);
-    }
-
-    .philosophy-question {
-      margin-top: 3vw;
-      font-family: 'Tinos', Georgia, serif;
-      font-size: clamp(20px, 2.491vw, 36px);
-      line-height: 1.131;
-      font-weight: 400;
-      letter-spacing: -0.026em;
-      color: var(--ink);
-      opacity: 0;
-      transform: translateY(12px);
-      transition: opacity 800ms ease, transform 800ms cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    .philosophy-question.is-visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    /* Contact Band */
-    .contact-band {
-      position: relative;
-      width: 100%;
-      height: clamp(280px, 26vw, 460px);
-      background-color: #2b261e;
-      overflow: hidden;
-    }
-
-    .contact-img-wrap {
-      position: absolute;
-      inset: -6% 0;
-      width: 100%;
-      height: 112%;
-      will-change: transform;
-    }
-
-    .contact-img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: right center;
-      transition: filter 400ms ease;
-    }
-
-    .contact-link {
-      position: absolute;
-      left: 3.333vw;
-      bottom: 22%;
-      display: inline-flex;
-      align-items: flex-start;
-      color: var(--on-photo-contact);
-      z-index: 2;
-    }
-
-    .contact-heading {
-      font-size: clamp(30px, 3.738vw, 54px);
-      line-height: 1.145;
-      font-weight: 300;
-      letter-spacing: -0.032em;
-      color: var(--on-photo-contact);
-    }
-
-    .contact-arrow {
-      display: inline-block;
-      margin-left: 3.333vw;
-      margin-top: 0.972vw;
-      font-size: clamp(27px, 3.413vw, 49px);
-      line-height: 1;
-      font-weight: 300;
-      color: var(--on-photo-contact);
-      transform: none;
-      transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    .contact-band:hover .contact-arrow,
-    .contact-link:focus-visible .contact-arrow {
-      transform: translateX(6px);
-    }
-
-    .contact-band:hover .contact-img {
-      filter: brightness(1.04);
-    }
-
-    /* Footer */
-    .footer {
-      position: relative;
-      padding: 4vw 3.333vw 4vw;
-      background-color: var(--bg-paper);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
-    .footer-columns {
-      display: flex;
-      flex-wrap: wrap;
-      width: 100%;
-      align-items: flex-start;
-    }
-
-    .footer-col-contact { width: 50%; }
-    .footer-col-nav,
-    .footer-col-social {
-      width: 25%;
-    }
-
-    .footer-col-mark {
-      width: 100%;
-      padding-top: 4vw;
-      display: flex;
-      justify-content: flex-start;
-    }
-
-    .footer-heading {
-      font-size: clamp(15px, 1.111vw, 17px);
-      line-height: 1.813;
-      font-weight: 300;
-      text-transform: uppercase;
-      color: var(--ink);
-      margin-bottom: 2.014vw;
-    }
-
-    .footer-links {
-      list-style: none;
-    }
-
-    .footer-links li {
-      font-size: clamp(15px, 1.111vw, 17px);
-      line-height: 1.813;
-      font-weight: 300;
-      color: var(--ink);
-    }
-
-    .footer-link {
-      position: relative;
-      display: inline-block;
-    }
-
-    .footer-wordmark {
-      font-size: clamp(64px, 7.962vw, 115px);
-      line-height: 1;
-      font-weight: 400;
-      letter-spacing: -0.02em;
-      color: var(--ink);
-      white-space: nowrap;
-      transition: letter-spacing 1200ms cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    .footer-wordmark.is-visible {
-      letter-spacing: -0.054em;
-    }
-
-    .footer-closing {
-      margin-top: 3vw;
-      margin-left: calc(38% - 3.333vw);
-      font-size: clamp(16px, 1.528vw, 21px);
-      line-height: 1.227;
-      font-weight: 300;
-      letter-spacing: -0.032em;
-      color: var(--ink);
-    }
-
-    .footer-closing-year {
-      color: var(--muted-year);
-    }
-
-    /* Mobile <= 600px */
-    @media (max-width: 600px) {
-      .project-link {
-        gap: 12px;
-      }
-
-      .project-name {
-        font-size: 22px;
-        line-height: 1.25;
-      }
-
-      .project-more {
-        font-size: 11px;
-      }
-
-      .more-work {
-        padding: 0 20px;
-      }
-
-      .more-head {
-        flex-wrap: wrap;
-        gap: 8px 16px;
-        padding-top: 14px;
-        margin-bottom: 20px;
-      }
-
-      .more-all,
-      .work-name {
-        font-size: 14px;
-        line-height: 22px;
-      }
-
-      .work-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 24px 12px;
-      }
-
-      .work-name {
-        margin-top: 8px;
-      }
-
-      .experience {
-        padding: 80px 20px 0;
-      }
-
-      .section-head {
-        flex-direction: column;
-        gap: 24px;
-        margin-bottom: 40px;
-      }
-
-      .section-title {
-        width: 100%;
-        font-size: 27px;
-        line-height: 1.15;
-        letter-spacing: -0.8px;
-      }
-
-      .xp-row {
-        grid-template-columns: 1fr;
-        row-gap: 12px;
-        padding: 24px 0 28px;
-      }
-
-      .xp-date,
-      .xp-role,
-      .xp-duties li,
-      .edu-major {
-        font-size: 14px;
-        line-height: 22px;
-      }
-
-      .xp-current,
-      .skill-use {
-        font-size: 11px;
-        line-height: 16px;
-      }
-
-      .xp-company,
-      .edu-school,
-      .skill-name {
-        padding-right: 0;
-        font-size: 22px;
-        line-height: 1.25;
-        letter-spacing: -0.4px;
-      }
-
-      .xp-role {
-        margin-top: 4px;
-      }
-
-      .xp-duties li {
-        padding-left: 20px;
-      }
-
-      .credentials {
-        grid-template-columns: 1fr;
-        row-gap: 72px;
-        padding: 72px 20px 0;
-      }
-
-      .cred-col:first-child {
-        padding-right: 0;
-      }
-
-      .cred-col > .section-label {
-        padding-bottom: 12px;
-        margin-bottom: 20px;
-      }
-
-      .edu-years {
-        font-size: 40px;
-        letter-spacing: -1.5px;
-      }
-
-      .edu-school {
-        margin-top: 16px;
-      }
-
-      .skill-list li {
-        padding: 14px 0;
-      }
-
-      .cred-col > .sub-label {
-        margin-top: 40px;
-        margin-bottom: 14px;
-      }
-
-      .expertise {
-        gap: 8px;
-      }
-
-      .expertise li {
-        padding: 6px 12px;
-        font-size: 13px;
-        line-height: 20px;
-      }
-
-      .hero {
-        height: 650px;
-      }
-
-      .header {
-        top: 24px;
-        left: 20px;
-        right: 20px;
-      }
-
-      .header-mark,
-      .menu-link {
-        font-size: 18px;
-        line-height: 22px;
-        letter-spacing: -0.5px;
-      }
-
-      .menu-arrow {
-        font-size: 18px;
-        margin-top: 8px;
-      }
-
-      .hero-headline {
-        left: 20px;
-        right: 20px;
-        width: auto;
-        bottom: 140px;
-        font-size: 9vw;
-        line-height: 1.05;
-        letter-spacing: -2px;
-      }
-
-      .introduction {
-        min-height: auto;
-        padding: 48px 20px 0;
-      }
-
-      .section-label {
-        font-size: 12px;
-        line-height: 16px;
-      }
-
-      .intro-statement {
-        margin-top: 40px;
-        margin-bottom: 56px;
-        margin-left: 0;
-        max-width: 100%;
-        font-size: 27px;
-        line-height: 1.15;
-        letter-spacing: -1.5px;
-      }
-
-      /* On phones the intro flows as one paragraph and fades in */
-      .intro-statement {
-        opacity: 0;
-        transition: opacity 700ms ease;
-      }
-
-      .intro-statement.is-visible {
-        opacity: 1;
-      }
-
-      .intro-statement .line-mask,
-      .intro-statement .line-inner {
-        display: inline;
-        padding: 0;
-        margin: 0;
-        transform: none;
-      }
-
-      .projects {
-        min-height: auto;
-        padding: 0 20px 80px;
-        flex-direction: column;
-        gap: 45px;
-      }
-
-      .project-left,
-      .project-right {
-        width: 100%;
-        margin: 0;
-      }
-
-      .project-left .project-frame {
-        height: auto;
-        aspect-ratio: 475 / 576;
-      }
-
-      .project-right .project-frame {
-        height: auto;
-        aspect-ratio: 619 / 371;
-      }
-
-      .project-left .project-caption,
-      .project-right .project-caption {
-        padding-left: 0;
-        margin-top: 12px;
-        font-size: 14px;
-        line-height: 22px;
-      }
-
-      .philosophy {
-        min-height: auto;
-        padding: 56px 20px 64px;
-      }
-
-      .philosophy-question {
-        margin-top: 28px;
-        font-size: 24px;
-        line-height: 1.2;
-        letter-spacing: -0.8px;
-      }
-
-      .contact-band {
-        height: 340px;
-      }
-
-      .contact-img {
-        object-position: 80% center;
-      }
-
-      /* Darken the lower part so the heading stays readable over the light wall */
-      .contact-img-wrap::after {
-        content: "";
-        position: absolute;
-        inset: 0;
-        background: linear-gradient(to top, rgba(43, 38, 30, 0.85) 0%, rgba(43, 38, 30, 0.35) 55%, rgba(43, 38, 30, 0) 100%);
-      }
-
-      .contact-link {
-        left: 20px;
-        right: 20px;
-        bottom: 64px;
-      }
-
-      .contact-heading {
-        font-size: 34px;
-        line-height: 1.12;
-        letter-spacing: -1.4px;
-      }
-
-      .contact-arrow {
-        margin-left: 20px;
-        margin-top: 6px;
-        font-size: 30px;
-      }
-
-      .footer {
-        min-height: auto;
-        padding: 36px 20px 48px;
-      }
-
-      .footer-columns {
-        flex-wrap: wrap;
-        row-gap: 36px;
-      }
-
-      .footer-col-nav,
-      .footer-col-social {
-        width: 50%;
-      }
-
-      .footer-col-contact {
-        width: 100%;
-      }
-
-      .footer-col-mark {
-        width: 100%;
-        padding-top: 24px;
-        justify-content: flex-start;
-      }
-
-      .footer-heading,
-      .footer-links li {
-        font-size: 14px;
-        line-height: 24px;
-      }
-
-      .footer-heading {
-        margin-bottom: 12px;
-      }
-
-      .footer-wordmark {
-        white-space: normal;
-        font-size: 17vw;
-        line-height: 1;
-        letter-spacing: -0.05em;
-      }
-
-      .footer-wordmark.is-visible {
-        letter-spacing: -0.05em;
-      }
-
-      .footer-closing {
-        margin-top: 48px;
-        margin-left: 0;
-        font-size: 16px;
-        line-height: 22px;
-        letter-spacing: -0.4px;
-      }
-    }
-
-    /* Reduced Motion */
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+    img { display: block; max-width: 100%; }
+    button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+    :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+    .wrap { max-width: 1440px; margin-inline: auto; padding-inline: var(--pad); }
+    .eyebrow { font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--ink); font-weight: 500; }
+    .dash { display: block; width: 26px; height: 1px; background: var(--ink); }
+    .h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(2.3rem, 4.2vw, 3.9rem); line-height: 1; letter-spacing: -.005em; }
+
+    /* ───────── Header ───────── */
+    .nav { position: sticky; top: 0; z-index: 30; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid transparent; transition: border-color .3s; }
+    .nav.is-stuck { border-bottom-color: var(--line); }
+    .nav-in { max-width: 1440px; margin-inline: auto; padding: 0 var(--pad); height: 84px; display: flex; align-items: center; }
+    .logo { display: flex; align-items: center; gap: 18px; }
+    .logo svg { width: 38px; height: 38px; flex: none; }
+    .logo b { display: block; font-weight: 500; font-size: 15.5px; letter-spacing: .24em; line-height: 1.15; text-transform: uppercase; white-space: nowrap; }
+    .logo small { display: block; margin-top: 6px; font-size: 10px; font-weight: 400; letter-spacing: .34em; color: var(--muted); text-transform: uppercase; white-space: nowrap; }
+    .nav-links { margin-left: auto; display: flex; gap: clamp(22px, 4.6vw, 62px); font-size: 14px; }
+    .nav-links a { position: relative; padding: 6px 0; }
+    .nav-links a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--ink); transform: scaleX(0); transform-origin: left; transition: transform .3s; }
+    .nav-links a:hover::after, .nav-links a.is-active::after { transform: scaleX(1); }
+    .lang { margin-left: clamp(24px, 5.2vw, 80px); display: flex; gap: 6px; font-size: 14px; color: var(--muted); }
+    .lang button { padding: 4px 2px; color: var(--muted); transition: color .2s; }
+    .lang button[aria-pressed="true"] { color: var(--ink); font-weight: 600; }
+    .menu-btn { display: none; margin-left: auto; font-size: 14px; padding: 8px 0 8px 12px; }
+
+    /* ───────── Projects hero ───────── */
+    .hero { display: grid; grid-template-columns: minmax(250px, 29%) 1fr; gap: clamp(24px, 4vw, 56px); padding-top: 8px; align-items: stretch; }
+    .hero-text { padding: 26px 0 0 clamp(0px, 3.4vw, 40px); display: flex; flex-direction: column; }
+    .hero-text > * { opacity: 0; animation: up .9s cubic-bezier(.2, .7, .2, 1) forwards; }
+    .hero-text > :nth-child(2) { animation-delay: .08s; }
+    .hero-text > :nth-child(3) { animation-delay: .16s; }
+    .hero-text > :nth-child(4) { animation-delay: .24s; }
+    @keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    .hero h1 { margin-top: 22px; font-family: var(--serif); font-weight: 500; font-size: clamp(3rem, 5.6vw, 5.5rem); line-height: .93; letter-spacing: -.01em; }
+    .hero .dash { margin: 30px 0 24px; }
+    .hero-text p { max-width: 30ch; font-size: 14.5px; line-height: 1.65; }
+    .hero-media { position: relative; align-self: start; width: 100%; aspect-ratio: 776 / 341; background: var(--bg-soft); overflow: hidden; }
+    .slide { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .7s ease; }
+    .slide.is-on { opacity: 1; }
+    .hero-idx { position: absolute; right: 18px; bottom: 14px; color: #fff; font-size: 13px; letter-spacing: .08em; text-shadow: 0 1px 8px rgba(0, 0, 0, .45); }
+
+    /* ───────── Filter row ───────── */
+    .filters { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 28px 0 22px; }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px clamp(22px, 3.4vw, 44px); padding-left: clamp(0px, 1.9vw, 24px); }
+    .tab { position: relative; padding: 8px 0; font-size: 14px; color: var(--ink); }
+    .tab::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--ink); transform: scaleX(0); transform-origin: left; transition: transform .3s; }
+    .tab:hover::after { transform: scaleX(.5); }
+    .tab[aria-pressed="true"] { font-weight: 600; }
+    .tab[aria-pressed="true"]::after { transform: scaleX(1); }
+    .pager { display: flex; align-items: center; gap: clamp(16px, 3vw, 40px); font-size: 14px; color: var(--muted); white-space: nowrap; }
+    .pager .count b { color: var(--ink); font-weight: 600; }
+    .pager .count i { font-style: normal; margin: 0 12px; }
+    .pager .arrows { display: flex; gap: clamp(14px, 2.4vw, 30px); }
+    .pager .arrows button { width: 28px; height: 28px; display: grid; place-items: center; color: var(--ink); transition: transform .2s; }
+    .pager .arrows button:hover { transform: scale(1.18); }
+    .pager svg { width: 18px; height: 18px; }
+
+    /* ───────── Project grid ───────── */
+    .ph { position: relative; overflow: hidden; background: var(--bg-soft); }
+    .ph img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.4s cubic-bezier(.2, .7, .2, 1); }
+    .ph:hover img { transform: scale(1.045); }
+    #projects { scroll-margin-top: 92px; }
+
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(30px, 3.6vw, 52px) clamp(18px, 2.4vw, 32px); padding: 6px 0 4px; }
+    .card.is-hidden { display: none; }
+    .card-link { display: block; color: inherit; }
+    .card .ph { aspect-ratio: 4 / 3; }
+    .card .cap { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding-top: 16px; }
+    .card h3 { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: clamp(1.45rem, 1.85vw, 1.8rem); line-height: 1.04; letter-spacing: -.005em; }
+    .card .meta { margin-top: 8px; font-size: 13px; color: var(--muted); }
+    .card .meta b { font-weight: 500; color: var(--ink); }
+    .card .go { flex: none; width: 20px; height: 20px; margin-top: 4px; color: var(--ink); transition: transform .3s; }
+    .card-link:hover .go { transform: translate(3px, -3px); }
+    .more { display: flex; justify-content: center; padding: 44px 0 6px; }
+    .more[hidden] { display: none; }
+    .more button { padding: 8px 2px; font-size: 14px; border-bottom: 1px solid var(--ink); transition: opacity .2s; }
+    .more button:hover { opacity: .6; }
+    .behance { margin-top: 30px; text-align: center; font-size: 13.5px; color: var(--muted); }
+    .behance a { color: var(--ink); border-bottom: 1px solid var(--line); padding-bottom: 1px; }
+    .empty { display: none; padding: 20px 0 0; font-size: 14px; color: var(--muted); }
+    .empty.show { display: block; }
+
+    /* ───────── Sections ───────── */
+    section.block { padding-top: clamp(72px, 9vw, 128px); }
+    .about { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(32px, 6vw, 96px); align-items: start; }
+    .about .h2 { margin-top: 22px; max-width: 12ch; }
+    .about p.lead { font-size: clamp(15px, 1.25vw, 17.5px); line-height: 1.7; max-width: 52ch; }
+    .stats { margin-top: 36px; display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--ink); }
+    .stat { padding: 20px 16px 0 0; }
+    .stat + .stat { padding-left: 18px; border-left: 1px solid var(--line); }
+    .stat .n { font-family: var(--serif); font-weight: 500; font-size: clamp(2.6rem, 4.4vw, 4.1rem); line-height: 1; }
+    .stat p { margin-top: 10px; font-size: 13px; color: var(--muted); line-height: 1.45; max-width: 20ch; }
+
+    .sec-head { margin-bottom: clamp(28px, 4vw, 52px); }
+    .sec-head .h2 { margin-top: 22px; }
+    .jobs { border-top: 1px solid var(--ink); }
+    .job { display: grid; grid-template-columns: minmax(150px, .7fr) 1.35fr 1.25fr; gap: clamp(16px, 3vw, 48px); padding: clamp(22px, 2.6vw, 34px) clamp(0px, 1vw, 12px); border-bottom: 1px solid var(--line); transition: background .3s; }
+    .job:hover { background: var(--bg-soft); }
+    .job-date { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; font-size: 14px; font-variant-numeric: tabular-nums; }
+    .tag { font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 999px; border: 1px solid currentColor; }
+    .job h3 { font-family: var(--serif); font-weight: 500; font-size: clamp(1.6rem, 2.3vw, 2.25rem); line-height: 1.04; }
+    .role { margin-top: 8px; font-size: 14px; color: var(--muted); }
+    .job-list { display: grid; gap: 7px; font-size: 14px; align-content: start; }
+    .job-list li { display: grid; grid-template-columns: 18px 1fr; }
+    .job-list li::before { content: "—"; color: var(--muted); }
+    .job.now { background: var(--brown); color: var(--bg); border-bottom-color: var(--brown); margin-inline: calc(var(--pad) * -.25); padding-inline: calc(clamp(0px, 1vw, 12px) + var(--pad) * .25); }
+    .job.now:hover { background: var(--brown); }
+    .job.now .role, .job.now .job-list li::before { color: rgba(234, 227, 217, .65); }
+
+    .two { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 96px); }
+    .edu .years { margin-top: 24px; font-family: var(--serif); font-weight: 500; font-size: clamp(3rem, 5.6vw, 5.2rem); line-height: 1; }
+    .edu .school { margin-top: 18px; font-family: var(--serif); font-style: italic; font-weight: 500; font-size: clamp(1.6rem, 2.4vw, 2.3rem); line-height: 1.1; max-width: 22ch; }
+    .edu .major { margin-top: 12px; font-size: 14px; color: var(--muted); }
+    .skills { margin-top: 24px; border-top: 1px solid var(--ink); }
+    .skills li { padding: 14px 0; border-bottom: 1px solid var(--line); font-family: var(--serif); font-weight: 500; font-size: clamp(1.4rem, 2vw, 1.9rem); line-height: 1.1; transition: padding .3s; }
+    .skills li:hover { padding-left: 10px; }
+
+    /* ───────── Contact ───────── */
+    .contact { margin-top: clamp(72px, 9vw, 128px); background: var(--brown); color: var(--bg); padding: clamp(56px, 7vw, 96px) 0 26px; }
+    .contact .eyebrow { color: rgba(234, 227, 217, .7); }
+    .contact .dash { background: var(--bg); }
+    .contact .h2 { margin: 22px 0 clamp(28px, 4vw, 48px); font-size: clamp(2.1rem, 3.8vw, 3.4rem); }
+    .links { border-top: 1px solid rgba(234, 227, 217, .35); }
+    .links a { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 16px 0; border-bottom: 1px solid rgba(234, 227, 217, .2); font-family: var(--serif); font-weight: 500; font-size: clamp(1.5rem, 2.2vw, 2rem); transition: padding .3s, background .3s; }
+    .links a small { font-family: var(--sans); font-size: 14px; font-weight: 400; color: rgba(234, 227, 217, .65); }
+    .links a:hover { padding-inline: 14px; background: rgba(234, 227, 217, .06); }
+    footer { margin-top: clamp(44px, 6vw, 80px); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 13px; color: rgba(234, 227, 217, .6); }
+
+    /* ───────── Reveal ───────── */
+    .js .reveal { opacity: 0; transform: translateY(18px); transition: opacity .8s ease, transform .8s cubic-bezier(.2, .7, .2, 1); }
+    .js .reveal.in { opacity: 1; transform: none; }
     @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
+      html { scroll-behavior: auto; }
+      .hero-text > * { opacity: 1; animation: none; }
+      .js .reveal { opacity: 1; transform: none; transition: none; }
+      .slide, .ph img { transition: none; }
+    }
 
-      .hero-img,
-      .header,
-      .hero-line-1,
-      .hero-line-2 {
-        animation: none !important;
-        opacity: 1 !important;
-        transform: none !important;
-      }
-
-      .intro-label,
-      .intro-statement .line-inner,
-      .project-reveal,
-      .project-caption,
-      .philosophy-question,
-      .reveal,
-      .footer-wordmark {
-        transition: none !important;
-        opacity: 1 !important;
-        transform: none !important;
-        clip-path: none !important;
-      }
-
-      .footer-wordmark {
-        letter-spacing: -0.054em;
-      }
-
-      .contact-img-wrap {
-        transform: none !important;
-      }
+    /* ───────── Responsive ───────── */
+    @media (max-width: 900px) {
+      .nav-in { height: 68px; }
+      .menu-btn { display: block; }
+      .lang { margin-left: 18px; }
+      .nav-links { position: absolute; top: 100%; left: 0; right: 0; margin: 0; flex-direction: column; gap: 0; padding: 8px var(--pad) 18px; background: var(--bg); border-bottom: 1px solid var(--line); display: none; }
+      .nav-links.open { display: flex; }
+      .nav-links a { padding: 12px 0; font-size: 16px; }
+      .nav-links a::after { display: none; }
+      .nav-links a.is-active { font-weight: 600; }
+      .hero { grid-template-columns: 1fr; padding-top: 12px; }
+      .hero-text { padding: 18px 0 8px; }
+      .hero h1 { margin-top: 16px; }
+      .hero .dash { margin: 22px 0 18px; }
+      .hero-text p { max-width: 42ch; }
+      .about, .two { grid-template-columns: 1fr; }
+      .job { grid-template-columns: 1fr; gap: 14px; }
+      .job-date { flex-direction: row; align-items: center; gap: 12px; }
+      .grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 520px) {
+      .grid { grid-template-columns: 1fr; }
+      .logo { gap: 12px; }
+      .logo svg { width: 32px; height: 32px; }
+      .logo b { font-size: 13px; letter-spacing: .18em; }
+      .logo small { font-size: 9px; letter-spacing: .26em; }
+      .filters { flex-wrap: wrap; padding: 22px 0 16px; }
+      .tabs { padding-left: 0; gap: 4px 22px; }
+      .stats { grid-template-columns: 1fr; }
+      .stat + .stat { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); margin-top: 18px; }
+      .stat p { max-width: none; }
+      .links a small { display: none; }
     }
   </style>
 </head>
-<body>
-  <header class="hero" id="top">
-    <div class="hero-img-wrap">
-      <img
-        class="hero-img"
-        src="images/hero.webp"
-        alt="Warm living room with a cream modular sofa, a low walnut coffee table on a jute rug, arched plaster niches with shelves and vases, a woven timber ceiling and sheer curtains over a garden window"
-      >
-    </div>
+<body id="top">
 
-    <div class="header">
-      <a href="#top" class="header-mark">VŨ QUANG TIẾN</a>
-      <a href="#footer" class="menu-link" aria-label="Jump to menu in footer">
-        <span class="menu-text">MENU</span>
-        <span class="menu-arrow" aria-hidden="true">↓</span>
+  <header class="nav" id="nav">
+    <div class="nav-in">
+      <a class="logo" href="#top" aria-label="Vũ Quang Tiến — Interior design">
+        <svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><rect x=".5" y=".5" width="37" height="37"/><path d="M.5 37.5L37.5 .5"/></svg>
+        <span><b>Vũ Quang Tiến</b><small data-vi="Thiết kế nội thất">Interior Design</small></span>
       </a>
+      <nav class="nav-links" id="navLinks" aria-label="Main">
+        <a href="#top" data-vi="Trang chủ">Home</a>
+        <a href="#projects" data-spy="projects" data-vi="Dự án">Projects</a>
+        <a href="#about" data-spy="about" data-vi="Giới thiệu">About</a>
+        <a href="#experience" data-spy="experience" data-vi="Kinh nghiệm">Experience</a>
+        <a href="#contact" data-spy="contact" data-vi="Liên hệ">Contact</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Language / Ngôn ngữ">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button><span aria-hidden="true">/</span><button type="button" data-lang="vi" aria-pressed="false">VI</button>
+      </div>
+      <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="navLinks" data-vi="Menu">Menu</button>
     </div>
-
-    <h1 class="hero-headline">
-      <span class="line-mask"><span class="line-inner hero-line-1">Designing Spaces</span></span>
-      <span class="line-mask"><span class="line-inner hero-line-2">Worth Living In</span></span>
-    </h1>
   </header>
 
   <main>
-    <section class="introduction" id="about">
-      <p class="section-label intro-label">INTRODUCTION — INTERIOR DESIGNER · CEO, 945 DESIGN</p>
-      <p class="intro-statement">
-        <span class="line-mask"><span class="line-inner">I'm Vũ Quang Tiến, an interior designer</span></span>
-        <span class="line-mask"><span class="line-inner">and CEO of 945 Design. Since 2017 I've</span></span>
-        <span class="line-mask"><span class="line-inner">worked on houses, apartments, offices and</span></span>
-        <span class="line-mask"><span class="line-inner">gaming cafés — from first sketch to finished build.</span></span>
-      </p>
-    </section>
-
-    <section class="projects" id="projects" aria-label="Selected projects">
-      <article class="project-left">
-        <div class="project-frame">
-          <div class="project-reveal">
-            <img src="images/projects/locs.png" alt="Loc's Apartment: open kitchen with a marble island and sink, dining table beyond under ring and cone pendant lights, floor-length beige curtains">
-          </div>
+    <!-- ═════════ HERO — SELECTED WORKS ═════════ -->
+    <div class="wrap">
+      <section class="hero" data-spy-section="projects">
+        <div class="hero-text">
+          <span class="eyebrow" data-vi="Dự án">Projects</span>
+          <h1 data-vi="Dự án<br>tiêu biểu">Selected<br>Works</h1>
+          <span class="dash"></span>
+          <p data-vi="Tuyển chọn các dự án thiết kế nội thất khám phá sự cân bằng giữa con người, không gian và cảm xúc.">A collection of interior design projects that explore the balance between people, space and emotion.</p>
         </div>
-        <p class="project-caption"><a href="https://www.behance.net/gallery/239753091/Locs-Apartment" target="_blank" rel="noopener noreferrer" class="project-link"><span class="project-name">Loc's Apartment</span><span class="project-more">Behance ↗</span></a></p>
-      </article>
-
-      <article class="project-right">
-        <div class="project-frame">
-          <div class="project-reveal">
-            <img src="images/projects/aman.webp" alt="AMAN Thailand: hotel suite at golden hour with floor-to-ceiling city views, a round stone table and lounge chairs, and a bed against a curved slatted timber wall">
-          </div>
+        <div class="hero-media" id="heroMedia">
+          <img class="slide is-on" src="https://mir-s3-cdn-cf.behance.net/projects/original/dff4b1226447957.Y3JvcCwyMzAxLDE4MDAsNDUwLDA.jpg" alt="Steve's House" fetchpriority="high">
+          <img class="slide" data-src="https://mir-s3-cdn-cf.behance.net/projects/original/5df37c239753091.Y3JvcCwxMDA2LDc4NywxOTYsMA.png" alt="Loc's Apartment">
+          <img class="slide" data-src="https://mir-s3-cdn-cf.behance.net/projects/original/3a3ff5231079627.Y3JvcCwyNTU2LDIwMDAsMjIxLDA.png" alt="Truc's House – LK">
+          <img class="slide" data-src="https://mir-s3-cdn-cf.behance.net/projects/original/45635c199956667.Y3JvcCwyNzYxLDIxNjAsNTQwLDA.jpg" alt="Our Lady of Mont Carmel">
+          <span class="hero-idx" id="heroIdx">001</span>
         </div>
-        <p class="project-caption"><a href="https://www.behance.net/gallery/257288283/AMAN-THAILAND" target="_blank" rel="noopener noreferrer" class="project-link"><span class="project-name">AMAN Thailand</span><span class="project-more">Behance ↗</span></a></p>
-      </article>
-    </section>
+      </section>
 
-    <section class="more-work" aria-label="More projects">
-      <div class="more-head">
-        <p class="section-label">MORE WORK</p>
-        <a href="https://www.behance.net/tienvuid" target="_blank" rel="noopener noreferrer" class="footer-link more-all">All projects on Behance ↗</a>
+      <!-- ═════════ FILTERS ═════════ -->
+      <div class="filters" id="projects">
+        <div class="tabs" role="group" aria-label="Filter projects">
+          <button class="tab" type="button" data-filter="all" aria-pressed="true" data-vi="Tất cả">All</button>
+          <button class="tab" type="button" data-filter="residential" aria-pressed="false" data-vi="Nhà ở">Residential</button>
+          <button class="tab" type="button" data-filter="hospitality" aria-pressed="false" data-vi="Nghỉ dưỡng">Hospitality</button>
+          <button class="tab" type="button" data-filter="commercial" aria-pressed="false" data-vi="Thương mại">Commercial</button>
+          <button class="tab" type="button" data-filter="religious" aria-pressed="false" data-vi="Tôn giáo">Religious</button>
+        </div>
+        <div class="pager">
+          <span class="count"><b id="cur">01</b><i>/</i><span id="tot">04</span></span>
+          <span class="arrows">
+            <button type="button" id="prev" aria-label="Previous"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M11.5 3L5.5 9l6 6"/></svg></button>
+            <button type="button" id="next" aria-label="Next"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M6.5 3l6 6-6 6"/></svg></button>
+          </span>
+        </div>
       </div>
-      <ul class="work-grid">
-        <li class="work-item reveal">
-          <a href="https://www.behance.net/gallery/235472083/Trungs-Apartment" target="_blank" rel="noopener noreferrer">
-            <div class="work-frame"><img src="images/projects/trungs.png" alt="Trung's Apartment interior render" loading="lazy"></div>
-            <p class="work-name">Trung's Apartment <span aria-hidden="true">↗</span></p>
-          </a>
-        </li>
-        <li class="work-item reveal">
-          <a href="https://www.behance.net/gallery/231079627/Trucs-House-LK" target="_blank" rel="noopener noreferrer">
-            <div class="work-frame"><img src="images/projects/trucs.png" alt="Truc's House – LK interior render" loading="lazy"></div>
-            <p class="work-name">Truc's House – LK <span aria-hidden="true">↗</span></p>
-          </a>
-        </li>
-        <li class="work-item reveal">
-          <a href="https://www.behance.net/gallery/226447957/Steves-house" target="_blank" rel="noopener noreferrer">
-            <div class="work-frame"><img src="images/projects/steves.jpg" alt="Steve's House interior render" loading="lazy"></div>
-            <p class="work-name">Steve's House <span aria-hidden="true">↗</span></p>
-          </a>
-        </li>
-        <li class="work-item reveal">
-          <a href="https://www.behance.net/gallery/214724827/Bedroom-(BH)" target="_blank" rel="noopener noreferrer">
-            <div class="work-frame"><img src="images/projects/bedroom.jpg" alt="Bedroom (BH) interior render" loading="lazy"></div>
-            <p class="work-name">Bedroom (BH) <span aria-hidden="true">↗</span></p>
-          </a>
-        </li>
-      </ul>
-    </section>
 
-    <section class="experience" id="experience">
-      <div class="section-head">
-        <p class="section-label">EXPERIENCE</p>
-        <h2 class="section-title reveal">Nine years, five companies —<br>from designer to CEO.</h2>
+      <!-- ═════════ PROJECT GRID ═════════
+           Các thẻ dự án được sinh từ projects.json (python3 gen_projects.py) rồi build.py chèn vào đúng chỗ này. -->
+      <div class="grid" id="grid">
+<article class="card reveal" data-cat="residential">
+  <a class="card-link" href="https://www.behance.net/gallery/239753091/Locs-Apartment" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/5df37c239753091.Y3JvcCwxMDA2LDc4NywxOTYsMA.png" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/5df37c239753091.Y3JvcCwxMDA2LDc4NywxOTYsMA.png 404w, https://mir-s3-cdn-cf.behance.net/projects/808/5df37c239753091.Y3JvcCwxMDA2LDc4NywxOTYsMA.png 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Loc&#x27;s Apartment"></div>
+    <div class="cap"><div><h3>Loc&#x27;s Apartment</h3><div class="meta"><b data-vi="Nhà ở">Residential</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="residential">
+  <a class="card-link" href="https://www.behance.net/gallery/235472083/Trungs-Apartment" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/93a2fd235472083.Y3JvcCwxNDM0LDExMjEsMCwxNzA.png" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/93a2fd235472083.Y3JvcCwxNDM0LDExMjEsMCwxNzA.png 404w, https://mir-s3-cdn-cf.behance.net/projects/808/93a2fd235472083.Y3JvcCwxNDM0LDExMjEsMCwxNzA.png 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Trung&#x27;s Apartment"></div>
+    <div class="cap"><div><h3>Trung&#x27;s Apartment</h3><div class="meta"><b data-vi="Nhà ở">Residential</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="residential">
+  <a class="card-link" href="https://www.behance.net/gallery/231079627/Trucs-House-LK" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/3a3ff5231079627.Y3JvcCwyNTU2LDIwMDAsMjIxLDA.png" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/3a3ff5231079627.Y3JvcCwyNTU2LDIwMDAsMjIxLDA.png 404w, https://mir-s3-cdn-cf.behance.net/projects/808/3a3ff5231079627.Y3JvcCwyNTU2LDIwMDAsMjIxLDA.png 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Truc&#x27;s House – LK"></div>
+    <div class="cap"><div><h3>Truc&#x27;s House – LK</h3><div class="meta"><b data-vi="Nhà ở">Residential</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="residential">
+  <a class="card-link" href="https://www.behance.net/gallery/226447957/Steves-house" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/dff4b1226447957.Y3JvcCwyMzAxLDE4MDAsNDUwLDA.jpg" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/dff4b1226447957.Y3JvcCwyMzAxLDE4MDAsNDUwLDA.jpg 404w, https://mir-s3-cdn-cf.behance.net/projects/808/dff4b1226447957.Y3JvcCwyMzAxLDE4MDAsNDUwLDA.jpg 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Steve&#x27;s House"></div>
+    <div class="cap"><div><h3>Steve&#x27;s House</h3><div class="meta"><b data-vi="Nhà ở">Residential</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="residential">
+  <a class="card-link" href="https://www.behance.net/gallery/214724827/Bedroom-(BH)" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/6399dd214724827.Y3JvcCwyMTEyLDE2NTEsMCwxNzI.jpg" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/6399dd214724827.Y3JvcCwyMTEyLDE2NTEsMCwxNzI.jpg 404w, https://mir-s3-cdn-cf.behance.net/projects/808/6399dd214724827.Y3JvcCwyMTEyLDE2NTEsMCwxNzI.jpg 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Bedroom (BH)"></div>
+    <div class="cap"><div><h3>Bedroom (BH)</h3><div class="meta"><b data-vi="Nhà ở">Residential</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="residential">
+  <a class="card-link" href="https://www.behance.net/gallery/226448871/Hanhs-Apartment" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/de0c13226448871.Y3JvcCwxMjUyLDk4MCw3NCww.png" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/de0c13226448871.Y3JvcCwxMjUyLDk4MCw3NCww.png 404w, https://mir-s3-cdn-cf.behance.net/projects/808/de0c13226448871.Y3JvcCwxMjUyLDk4MCw3NCww.png 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Hanh&#x27;s Apartment"></div>
+    <div class="cap"><div><h3>Hanh&#x27;s Apartment</h3><div class="meta"><b data-vi="Nhà ở">Residential</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="residential">
+  <a class="card-link" href="https://www.behance.net/gallery/213992749/Apartment" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/c13c41213992749.Y3JvcCwyMTU5LDE2ODksNDIyLDA.png" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/c13c41213992749.Y3JvcCwyMTU5LDE2ODksNDIyLDA.png 404w, https://mir-s3-cdn-cf.behance.net/projects/808/c13c41213992749.Y3JvcCwyMTU5LDE2ODksNDIyLDA.png 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Apartment"></div>
+    <div class="cap"><div><h3>Apartment</h3><div class="meta"><b data-vi="Nhà ở">Residential</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="commercial">
+  <a class="card-link" href="https://www.behance.net/gallery/211985403/KHU-NGH-TRUA-MT-TIN-LINE-1" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/895f76211985403.Y3JvcCwxMTQ1LDg5NSwxMjcsMA.png" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/895f76211985403.Y3JvcCwxMTQ1LDg5NSwxMjcsMA.png 404w, https://mir-s3-cdn-cf.behance.net/projects/808/895f76211985403.Y3JvcCwxMTQ1LDg5NSwxMjcsMA.png 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Khu nghỉ trưa mặt tiền Line 1"></div>
+    <div class="cap"><div><h3>Khu nghỉ trưa mặt tiền Line 1</h3><div class="meta"><b data-vi="Thương mại">Commercial</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="commercial">
+  <a class="card-link" href="https://www.behance.net/gallery/201196309/DIRECTOR-ROOM" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/e69959201196309.Y3JvcCwxNDAwLDEwOTUsMCwyMzk.jpg" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/e69959201196309.Y3JvcCwxNDAwLDEwOTUsMCwyMzk.jpg 404w, https://mir-s3-cdn-cf.behance.net/projects/808/e69959201196309.Y3JvcCwxNDAwLDEwOTUsMCwyMzk.jpg 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Director Room"></div>
+    <div class="cap"><div><h3>Director Room</h3><div class="meta"><b data-vi="Thương mại">Commercial</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="residential">
+  <a class="card-link" href="https://www.behance.net/gallery/202299481/RENOVATION-BATHROOM-KITCHEN" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/1c5265202299481.Y3JvcCwxMTkyLDkzMywxMDMsMA.jpg" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/1c5265202299481.Y3JvcCwxMTkyLDkzMywxMDMsMA.jpg 404w, https://mir-s3-cdn-cf.behance.net/projects/808/1c5265202299481.Y3JvcCwxMTkyLDkzMywxMDMsMA.jpg 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Renovation Bathroom, Kitchen"></div>
+    <div class="cap"><div><h3>Renovation Bathroom, Kitchen</h3><div class="meta"><b data-vi="Nhà ở">Residential</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="religious">
+  <a class="card-link" href="https://www.behance.net/gallery/199956667/Our-Lady-of-Mont-Carmel" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/45635c199956667.Y3JvcCwyNzYxLDIxNjAsNTQwLDA.jpg" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/45635c199956667.Y3JvcCwyNzYxLDIxNjAsNTQwLDA.jpg 404w, https://mir-s3-cdn-cf.behance.net/projects/808/45635c199956667.Y3JvcCwyNzYxLDIxNjAsNTQwLDA.jpg 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Our Lady of Mont Carmel"></div>
+    <div class="cap"><div><h3>Our Lady of Mont Carmel</h3><div class="meta"><b data-vi="Tôn giáo">Religious</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="religious">
+  <a class="card-link" href="https://www.behance.net/gallery/193405317/Our-Lady-of-Medjugorje" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/f61ce2193405317.Y3JvcCwxMzgwLDEwODAsMjcwLDA.jpg" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/f61ce2193405317.Y3JvcCwxMzgwLDEwODAsMjcwLDA.jpg 404w, https://mir-s3-cdn-cf.behance.net/projects/808/f61ce2193405317.Y3JvcCwxMzgwLDEwODAsMjcwLDA.jpg 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Our Lady of Medjugorje"></div>
+    <div class="cap"><div><h3>Our Lady of Medjugorje</h3><div class="meta"><b data-vi="Tôn giáo">Religious</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="religious">
+  <a class="card-link" href="https://www.behance.net/gallery/189210195/SMALL-CHAPEL-OUR-LADY-OF-GUADALUPE" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/c166c1189210195.Y3JvcCw5NDgsNzQyLDIyNSww.jpg" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/c166c1189210195.Y3JvcCw5NDgsNzQyLDIyNSww.jpg 404w, https://mir-s3-cdn-cf.behance.net/projects/808/c166c1189210195.Y3JvcCw5NDgsNzQyLDIyNSww.jpg 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Small Chapel “Our Lady of Guadalupe”"></div>
+    <div class="cap"><div><h3>Small Chapel “Our Lady of Guadalupe”</h3><div class="meta"><b data-vi="Tôn giáo">Religious</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="residential">
+  <a class="card-link" href="https://www.behance.net/gallery/150371513/CAMMY-HOUSE" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/927770150371513.Y3JvcCw5MDAsNzAzLDAsOTg.jpg" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/927770150371513.Y3JvcCw5MDAsNzAzLDAsOTg.jpg 404w, https://mir-s3-cdn-cf.behance.net/projects/808/927770150371513.Y3JvcCw5MDAsNzAzLDAsOTg.jpg 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Cammy House"></div>
+    <div class="cap"><div><h3>Cammy House</h3><div class="meta"><b data-vi="Nhà ở">Residential</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="religious">
+  <a class="card-link" href="https://www.behance.net/gallery/202564247/Nui-Cui-Op3" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/0fe959202564247.Y3JvcCwxODAwLDE0MDcsMCwyOTQ.jpg" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/0fe959202564247.Y3JvcCwxODAwLDE0MDcsMCwyOTQ.jpg 404w, https://mir-s3-cdn-cf.behance.net/projects/808/0fe959202564247.Y3JvcCwxODAwLDE0MDcsMCwyOTQ.jpg 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Nui Cui Op3"></div>
+    <div class="cap"><div><h3>Nui Cui Op3</h3><div class="meta"><b data-vi="Tôn giáo">Religious</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="religious">
+  <a class="card-link" href="https://www.behance.net/gallery/186514625/Chapel-of-Nui-CUi" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/5ab8c0186514625.Y3JvcCw5OTksNzgyLDAsMjA3.jpg" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/5ab8c0186514625.Y3JvcCw5OTksNzgyLDAsMjA3.jpg 404w, https://mir-s3-cdn-cf.behance.net/projects/808/5ab8c0186514625.Y3JvcCw5OTksNzgyLDAsMjA3.jpg 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Chapel of Nui Cui"></div>
+    <div class="cap"><div><h3>Chapel of Nui Cui</h3><div class="meta"><b data-vi="Tôn giáo">Religious</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="residential">
+  <a class="card-link" href="https://www.behance.net/gallery/120126745/Apartment" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/acdbf9120126745.Y3JvcCw4MDgsNjMyLDAsMA.jpg" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/acdbf9120126745.Y3JvcCw4MDgsNjMyLDAsMA.jpg 404w, https://mir-s3-cdn-cf.behance.net/projects/808/acdbf9120126745.Y3JvcCw4MDgsNjMyLDAsMA.jpg 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Apartment"></div>
+    <div class="cap"><div><h3>Apartment</h3><div class="meta"><b data-vi="Nhà ở">Residential</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="residential">
+  <a class="card-link" href="https://www.behance.net/gallery/130285807/My-house" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/aabcf9130285807.Y3JvcCwxMDA3LDc4OCwxOTcsMA.jpg" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/aabcf9130285807.Y3JvcCwxMDA3LDc4OCwxOTcsMA.jpg 404w, https://mir-s3-cdn-cf.behance.net/projects/808/aabcf9130285807.Y3JvcCwxMDA3LDc4OCwxOTcsMA.jpg 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="My House"></div>
+    <div class="cap"><div><h3>My House</h3><div class="meta"><b data-vi="Nhà ở">Residential</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="residential">
+  <a class="card-link" href="https://www.behance.net/gallery/135796953/MIZUKI-PARK-APARTMENT" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/9f48ce135796953.Y3JvcCwxNjAwLDEyNTEsMCw3NQ.png" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/9f48ce135796953.Y3JvcCwxNjAwLDEyNTEsMCw3NQ.png 404w, https://mir-s3-cdn-cf.behance.net/projects/808/9f48ce135796953.Y3JvcCwxNjAwLDEyNTEsMCw3NQ.png 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Mizuki Park Apartment"></div>
+    <div class="cap"><div><h3>Mizuki Park Apartment</h3><div class="meta"><b data-vi="Nhà ở">Residential</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="hospitality">
+  <a class="card-link" href="https://www.behance.net/gallery/120126047/Phan-Thiet-Resort" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/14899b120126047.Y3JvcCwxMzgwLDEwODAsMjcwLDA.jpg" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/14899b120126047.Y3JvcCwxMzgwLDEwODAsMjcwLDA.jpg 404w, https://mir-s3-cdn-cf.behance.net/projects/808/14899b120126047.Y3JvcCwxMzgwLDEwODAsMjcwLDA.jpg 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Phan Thiet Resort"></div>
+    <div class="cap"><div><h3>Phan Thiet Resort</h3><div class="meta"><b data-vi="Nghỉ dưỡng">Hospitality</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="residential">
+  <a class="card-link" href="https://www.behance.net/gallery/121467551/THU-DUC-HOUSE-VODUYNINH-STREET" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/695109121467551.Y3JvcCwxMzgwLDEwODAsMjcwLDA.jpg" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/695109121467551.Y3JvcCwxMzgwLDEwODAsMjcwLDA.jpg 404w, https://mir-s3-cdn-cf.behance.net/projects/808/695109121467551.Y3JvcCwxMzgwLDEwODAsMjcwLDA.jpg 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Thu Duc House – Vo Duy Ninh Street"></div>
+    <div class="cap"><div><h3>Thu Duc House – Vo Duy Ninh Street</h3><div class="meta"><b data-vi="Nhà ở">Residential</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="hospitality">
+  <a class="card-link" href="https://www.behance.net/gallery/121467237/BUNGALOW-MIDAS-RESORT" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/df25cd121467237.Y3JvcCwyODEyLDIyMDAsNTkxLDA.jpg" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/df25cd121467237.Y3JvcCwyODEyLDIyMDAsNTkxLDA.jpg 404w, https://mir-s3-cdn-cf.behance.net/projects/808/df25cd121467237.Y3JvcCwyODEyLDIyMDAsNTkxLDA.jpg 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Bungalow – Midas Resort"></div>
+    <div class="cap"><div><h3>Bungalow – Midas Resort</h3><div class="meta"><b data-vi="Nghỉ dưỡng">Hospitality</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="residential">
+  <a class="card-link" href="https://www.behance.net/gallery/121467071/KING-CROWN-INFINITY" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/34525c121467071.Y3JvcCwxOTUyLDE1MjYsMCwxMzA.jpg" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/34525c121467071.Y3JvcCwxOTUyLDE1MjYsMCwxMzA.jpg 404w, https://mir-s3-cdn-cf.behance.net/projects/808/34525c121467071.Y3JvcCwxOTUyLDE1MjYsMCwxMzA.jpg 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="King Crown Infinity"></div>
+    <div class="cap"><div><h3>King Crown Infinity</h3><div class="meta"><b data-vi="Nhà ở">Residential</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="residential">
+  <a class="card-link" href="https://www.behance.net/gallery/120124817/Countryhouse" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/7a509a120124817.Y3JvcCwxMzgwLDEwODAsMjcwLDA.jpg" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/7a509a120124817.Y3JvcCwxMzgwLDEwODAsMjcwLDA.jpg 404w, https://mir-s3-cdn-cf.behance.net/projects/808/7a509a120124817.Y3JvcCwxMzgwLDEwODAsMjcwLDA.jpg 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Countryhouse"></div>
+    <div class="cap"><div><h3>Countryhouse</h3><div class="meta"><b data-vi="Nhà ở">Residential</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="residential">
+  <a class="card-link" href="https://www.behance.net/gallery/121466969/MY-THO-HOUSE-1" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/c08bb4121466969.Y3JvcCwxOTE3LDE1MDAsMCww.jpg" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/c08bb4121466969.Y3JvcCwxOTE3LDE1MDAsMCww.jpg 404w, https://mir-s3-cdn-cf.behance.net/projects/808/c08bb4121466969.Y3JvcCwxOTE3LDE1MDAsMCww.jpg 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="My Tho House 1"></div>
+    <div class="cap"><div><h3>My Tho House 1</h3><div class="meta"><b data-vi="Nhà ở">Residential</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="residential">
+  <a class="card-link" href="https://www.behance.net/gallery/121465841/MY-THO-HOUSE" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/63aff5121465841.Y3JvcCwzODM1LDMwMDAsODUsMA.jpg" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/63aff5121465841.Y3JvcCwzODM1LDMwMDAsODUsMA.jpg 404w, https://mir-s3-cdn-cf.behance.net/projects/808/63aff5121465841.Y3JvcCwzODM1LDMwMDAsODUsMA.jpg 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="My Tho House"></div>
+    <div class="cap"><div><h3>My Tho House</h3><div class="meta"><b data-vi="Nhà ở">Residential</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="residential">
+  <a class="card-link" href="https://www.behance.net/gallery/121465419/SEMID-PHUC-AN-CITY" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/307606121465419.Y3JvcCwxMzgwLDEwODAsMjcwLDA.png" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/307606121465419.Y3JvcCwxMzgwLDEwODAsMjcwLDA.png 404w, https://mir-s3-cdn-cf.behance.net/projects/808/307606121465419.Y3JvcCwxMzgwLDEwODAsMjcwLDA.png 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Semid Phuc An City"></div>
+    <div class="cap"><div><h3>Semid Phuc An City</h3><div class="meta"><b data-vi="Nhà ở">Residential</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="commercial">
+  <a class="card-link" href="https://www.behance.net/gallery/120125597/Beerclub" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/bb3bd0120125597.Y3JvcCw5OTksNzgyLDAsMjA3.jpg" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/bb3bd0120125597.Y3JvcCw5OTksNzgyLDAsMjA3.jpg 404w, https://mir-s3-cdn-cf.behance.net/projects/808/bb3bd0120125597.Y3JvcCw5OTksNzgyLDAsMjA3.jpg 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Beerclub"></div>
+    <div class="cap"><div><h3>Beerclub</h3><div class="meta"><b data-vi="Thương mại">Commercial</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="residential">
+  <a class="card-link" href="https://www.behance.net/gallery/102375437/VINHOME-GRAND-PARK" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/70433e102375437.5f3506f8a888c.jpg" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/70433e102375437.5f3506f8a888c.jpg 404w, https://mir-s3-cdn-cf.behance.net/projects/808/70433e102375437.5f3506f8a888c.jpg 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Vinhome Grand Park"></div>
+    <div class="cap"><div><h3>Vinhome Grand Park</h3><div class="meta"><b data-vi="Nhà ở">Residential</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="religious">
+  <a class="card-link" href="https://www.behance.net/gallery/120125747/Altar" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/765f1f120125747.Y3JvcCwxNTM0LDEyMDAsMzQsMA.jpg" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/765f1f120125747.Y3JvcCwxNTM0LDEyMDAsMzQsMA.jpg 404w, https://mir-s3-cdn-cf.behance.net/projects/808/765f1f120125747.Y3JvcCwxNTM0LDEyMDAsMzQsMA.jpg 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Altar"></div>
+    <div class="cap"><div><h3>Altar</h3><div class="meta"><b data-vi="Tôn giáo">Religious</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="residential">
+  <a class="card-link" href="https://www.behance.net/gallery/141850777/KITCHEN" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/8a944a141850777.Y3JvcCwxMjU2LDk4MywzMzIsMA.png" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/8a944a141850777.Y3JvcCwxMjU2LDk4MywzMzIsMA.png 404w, https://mir-s3-cdn-cf.behance.net/projects/808/8a944a141850777.Y3JvcCwxMjU2LDk4MywzMzIsMA.png 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Kitchen"></div>
+    <div class="cap"><div><h3>Kitchen</h3><div class="meta"><b data-vi="Nhà ở">Residential</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="residential">
+  <a class="card-link" href="https://www.behance.net/gallery/188515275/SaiGon-Residence-Apartment" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/df24af188515275.Y3JvcCwxNDUwLDExMzQsMCwxNzI.png" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/df24af188515275.Y3JvcCwxNDUwLDExMzQsMCwxNzI.png 404w, https://mir-s3-cdn-cf.behance.net/projects/808/df24af188515275.Y3JvcCwxNDUwLDExMzQsMCwxNzI.png 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="SaiGon Residence Apartment"></div>
+    <div class="cap"><div><h3>SaiGon Residence Apartment</h3><div class="meta"><b data-vi="Nhà ở">Residential</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="residential">
+  <a class="card-link" href="https://www.behance.net/gallery/141851121/THE-SUNAVANUE" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/a94628141851121.Y3JvcCwxMDIyLDgwMCw4OCww.png" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/a94628141851121.Y3JvcCwxMDIyLDgwMCw4OCww.png 404w, https://mir-s3-cdn-cf.behance.net/projects/808/a94628141851121.Y3JvcCwxMDIyLDgwMCw4OCww.png 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="The Sunavanue"></div>
+    <div class="cap"><div><h3>The Sunavanue</h3><div class="meta"><b data-vi="Nhà ở">Residential</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="commercial">
+  <a class="card-link" href="https://www.behance.net/gallery/188514367/Bar-D2" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/7a70c4188514367.Y3JvcCwxMzgwLDEwODAsMjcwLDA.png" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/7a70c4188514367.Y3JvcCwxMzgwLDEwODAsMjcwLDA.png 404w, https://mir-s3-cdn-cf.behance.net/projects/808/7a70c4188514367.Y3JvcCwxMzgwLDEwODAsMjcwLDA.png 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Bar D2"></div>
+    <div class="cap"><div><h3>Bar D2</h3><div class="meta"><b data-vi="Thương mại">Commercial</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="residential">
+  <a class="card-link" href="https://www.behance.net/gallery/141849599/NINE-SOUTH-VILLA" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/3c7b39141849599.Y3JvcCwxMjAwLDkzOCwwLDMyOQ.png" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/3c7b39141849599.Y3JvcCwxMjAwLDkzOCwwLDMyOQ.png 404w, https://mir-s3-cdn-cf.behance.net/projects/808/3c7b39141849599.Y3JvcCwxMjAwLDkzOCwwLDMyOQ.png 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Nine South Villa"></div>
+    <div class="cap"><div><h3>Nine South Villa</h3><div class="meta"><b data-vi="Nhà ở">Residential</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="residential">
+  <a class="card-link" href="https://www.behance.net/gallery/141850345/APARTMEN-D4" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/1c0a31141850345.Y3JvcCwxMDIyLDgwMCw4OCww.png" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/1c0a31141850345.Y3JvcCwxMDIyLDgwMCw4OCww.png 404w, https://mir-s3-cdn-cf.behance.net/projects/808/1c0a31141850345.Y3JvcCwxMDIyLDgwMCw4OCww.png 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Apartment – D4"></div>
+    <div class="cap"><div><h3>Apartment – D4</h3><div class="meta"><b data-vi="Nhà ở">Residential</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="commercial">
+  <a class="card-link" href="https://www.behance.net/gallery/141850081/KARAOKE-QUN-10" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/af5aed141850081.Y3JvcCw4MDgsNjMyLDAsMA.jpg" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/af5aed141850081.Y3JvcCw4MDgsNjMyLDAsMA.jpg 404w, https://mir-s3-cdn-cf.behance.net/projects/808/af5aed141850081.Y3JvcCw4MDgsNjMyLDAsMA.jpg 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Karaoke – Quận 10"></div>
+    <div class="cap"><div><h3>Karaoke – Quận 10</h3><div class="meta"><b data-vi="Thương mại">Commercial</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="commercial">
+  <a class="card-link" href="https://www.behance.net/gallery/212032365/KING-GAMING" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/552ca2212032365.Y3JvcCw3MjcsNTY5LDM5LDMw.png" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/552ca2212032365.Y3JvcCw3MjcsNTY5LDM5LDMw.png 404w, https://mir-s3-cdn-cf.behance.net/projects/808/552ca2212032365.Y3JvcCw3MjcsNTY5LDM5LDMw.png 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="King Gaming"></div>
+    <div class="cap"><div><h3>King Gaming</h3><div class="meta"><b data-vi="Thương mại">Commercial</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="commercial">
+  <a class="card-link" href="https://www.behance.net/gallery/120127493/Gigiabyte-Office" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/bc9e16120127493.Y3JvcCw4MDgsNjMyLDAsMA.png" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/bc9e16120127493.Y3JvcCw4MDgsNjMyLDAsMA.png 404w, https://mir-s3-cdn-cf.behance.net/projects/808/bc9e16120127493.Y3JvcCw4MDgsNjMyLDAsMA.png 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Gigiabyte Office"></div>
+    <div class="cap"><div><h3>Gigiabyte Office</h3><div class="meta"><b data-vi="Thương mại">Commercial</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="commercial">
+  <a class="card-link" href="https://www.behance.net/gallery/211991117/Wakanda-PS" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/5df5d5211991117.Y3JvcCw3MTUsNTU5LDQ2LDM3.png" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/5df5d5211991117.Y3JvcCw3MTUsNTU5LDQ2LDM3.png 404w, https://mir-s3-cdn-cf.behance.net/projects/808/5df5d5211991117.Y3JvcCw3MTUsNTU5LDQ2LDM3.png 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Wakanda PS"></div>
+    <div class="cap"><div><h3>Wakanda PS</h3><div class="meta"><b data-vi="Thương mại">Commercial</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="commercial">
+  <a class="card-link" href="https://www.behance.net/gallery/141851495/GAMING" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/23b255141851495.Y3JvcCw4MDgsNjMyLDAsMA.jpg" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/23b255141851495.Y3JvcCw4MDgsNjMyLDAsMA.jpg 404w, https://mir-s3-cdn-cf.behance.net/projects/808/23b255141851495.Y3JvcCw4MDgsNjMyLDAsMA.jpg 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Gaming"></div>
+    <div class="cap"><div><h3>Gaming</h3><div class="meta"><b data-vi="Thương mại">Commercial</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="residential">
+  <a class="card-link" href="https://www.behance.net/gallery/101525027/CHUNG-CU-PHAN-RANG" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/eadc0b101525027.Y3JvcCwxMzgwLDEwODAsMjcwLDA.png" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/eadc0b101525027.Y3JvcCwxMzgwLDEwODAsMjcwLDA.png 404w, https://mir-s3-cdn-cf.behance.net/projects/808/eadc0b101525027.Y3JvcCwxMzgwLDEwODAsMjcwLDA.png 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Chung cư Phan Rang"></div>
+    <div class="cap"><div><h3>Chung cư Phan Rang</h3><div class="meta"><b data-vi="Nhà ở">Residential</b></div></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
+<article class="card reveal" data-cat="other">
+  <a class="card-link" href="https://www.behance.net/gallery/141853325/GRADUATION-THESIS" target="_blank" rel="noopener">
+    <div class="ph"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/a96291141853325.Y3JvcCwxMDgwLDg0NCwwLDUzNw.png" srcset="https://mir-s3-cdn-cf.behance.net/projects/404/a96291141853325.Y3JvcCwxMDgwLDg0NCwwLDUzNw.png 404w, https://mir-s3-cdn-cf.behance.net/projects/808/a96291141853325.Y3JvcCwxMDgwLDg0NCwwLDUzNw.png 808w" sizes="(min-width: 900px) 33vw, (min-width: 560px) 50vw, 100vw" width="808" height="632" loading="lazy" decoding="async" alt="Graduation Thesis"></div>
+    <div class="cap"><div><h3>Graduation Thesis</h3></div><svg class="go" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 15L15 5M7 5h8v8"/></svg></div>
+  </a>
+</article>
       </div>
-      <ol class="xp-list">
-        <li class="xp-row reveal">
-          <p class="xp-date">02.2022 — Present<span class="xp-current">CURRENT</span></p>
-          <div class="xp-org">
-            <h3 class="xp-company">945 Design Construction Design Company Limited</h3>
-            <p class="xp-role">CEO · Interior designer</p>
-          </div>
-          <ul class="xp-duties">
-            <li>Interior design: house, apartment, office</li>
-            <li>Meeting and working with clients</li>
-            <li>Design drawing approval</li>
-            <li>Reviewing interior shop drawings</li>
-            <li>Construction supervision</li>
-            <li>Organizing and overseeing construction</li>
-          </ul>
-        </li>
-        <li class="xp-row reveal">
-          <p class="xp-date">04.2021 — 02.2022</p>
-          <div class="xp-org">
-            <h3 class="xp-company">Vstudio Architecture Company Limited</h3>
-            <p class="xp-role">Senior interior designer · Interior shop drawing</p>
-          </div>
-          <ul class="xp-duties">
-            <li>Interior design: house, apartment, office</li>
-            <li>Interior shop drawings</li>
-          </ul>
-        </li>
-        <li class="xp-row reveal">
-          <p class="xp-date">06.2019 — 04.2021</p>
-          <div class="xp-org">
-            <h3 class="xp-company">Tropical House</h3>
-            <p class="xp-role">Interior designer · Team leader</p>
-          </div>
-          <ul class="xp-duties">
-            <li>Interior design: house, apartment, karaoke room</li>
-            <li>Construction supervision</li>
-            <li>Design drawing approval</li>
-          </ul>
-        </li>
-        <li class="xp-row reveal">
-          <p class="xp-date">05.2018 — 06.2019</p>
-          <div class="xp-org">
-            <h3 class="xp-company">WAYS Company Limited</h3>
-            <p class="xp-role">Interior designer</p>
-          </div>
-          <ul class="xp-duties">
-            <li>Game store interior design</li>
-            <li>Gaming café interior design</li>
-          </ul>
-        </li>
-        <li class="xp-row reveal">
-          <p class="xp-date">04.2017 — 05.2018</p>
-          <div class="xp-org">
-            <h3 class="xp-company">DOCTOR HOUSE Technical Trading &amp; Services Company Limited</h3>
-            <p class="xp-role">Interior designer</p>
-          </div>
-          <ul class="xp-duties">
-            <li>House interior design</li>
-            <li>Apartment interior design</li>
-          </ul>
-        </li>
-      </ol>
-    </section>
+      <div class="more"><button type="button" id="more"></button></div>
+      <p class="empty" id="emptyNote" data-vi="Chưa có dự án nào trong mục này.">No projects in this category yet.</p>
+      <p class="behance"><a href="https://www.behance.net/tienvuid" target="_blank" rel="noopener" data-vi="Xem toàn bộ hồ sơ trên Behance ↗">See the full portfolio on Behance ↗</a></p>
+    </div>
 
-    <section class="credentials" id="skills">
-      <div class="cred-col" id="education">
-        <p class="section-label">EDUCATION</p>
+    <!-- ═════════ ABOUT ═════════ -->
+    <section id="about" class="block wrap" data-spy-section="about">
+      <div class="about">
         <div class="reveal">
-          <p class="edu-years">2013 — 2018</p>
-          <h3 class="edu-school">Ho Chi Minh City University of Technology (HUTECH)</h3>
-          <p class="edu-major">Major: Interior Design</p>
+          <span class="eyebrow" data-vi="Giới thiệu">About</span>
+          <h2 class="h2" data-vi="Thiết kế những không gian đáng sống.">Designing spaces worth living in.</h2>
+        </div>
+        <div class="reveal">
+          <p class="lead" data-vi="Mục tiêu của mình là không ngừng trau dồi kỹ năng thiết kế nội thất: từ nắm bắt xu hướng mới đến sáng tạo những không gian sống độc đáo, cuốn hút — và mang lại giá trị cao nhất cho khách hàng và công ty.">My goal is to keep developing and refining my interior design skills — from capturing new trends to creatively crafting unique, engaging living spaces — while delivering the highest value to clients and the company.</p>
+          <div class="stats">
+            <div class="stat">
+              <div class="n"><span data-years-since="2017-04">9</span>+</div>
+              <p data-vi="năm trong nghề, từ 04/2017">years in the field, since 04/2017</p>
+            </div>
+            <div class="stat">
+              <div class="n">5</div>
+              <p data-vi="công ty, từ nhân viên thiết kế đến CEO">companies, from designer to CEO</p>
+            </div>
+            <div class="stat">
+              <div class="n"><span data-years-since="2022-02" data-years-until="2026-12">4</span>+</div>
+              <p data-vi="năm gắn bó với 945 Design">years with 945 Design</p>
+            </div>
+          </div>
         </div>
       </div>
-      <div class="cred-col">
-        <p class="section-label">SKILLS &amp; SOFTWARE</p>
-        <ul class="skill-list reveal">
-          <li><span class="skill-name">Autodesk 3ds Max</span><span class="skill-use">3D modeling</span></li>
-          <li><span class="skill-name">Autodesk AutoCAD</span><span class="skill-use">2D drafting</span></li>
-          <li><span class="skill-name">SketchUp</span><span class="skill-use">Concept modeling</span></li>
-          <li><span class="skill-name">V-Ray</span><span class="skill-use">Rendering</span></li>
-          <li><span class="skill-name">Corona</span><span class="skill-use">Rendering</span></li>
-          <li><span class="skill-name">Photoshop</span><span class="skill-use">Post-production</span></li>
-        </ul>
-        <p class="section-label sub-label">EXPERTISE</p>
-        <ul class="expertise reveal">
-          <li>Concept development</li>
-          <li>Design detailing</li>
-          <li>Shop drawings</li>
-          <li>Client communication</li>
-          <li>Team coordination</li>
-          <li>Construction supervision</li>
-        </ul>
+    </section>
+
+    <!-- ═════════ EXPERIENCE ═════════ -->
+    <section id="experience" class="block wrap" data-spy-section="experience">
+      <div class="sec-head reveal">
+        <span class="eyebrow" data-vi="Kinh nghiệm">Experience</span>
+        <h2 class="h2" data-vi="Kinh nghiệm<br>làm việc">Work<br>experience</h2>
+      </div>
+
+      <div class="jobs">
+        <article class="job now reveal">
+          <div class="job-date">
+            <span>01.2027 — <span data-vi="Nay">Present</span></span>
+            <span class="tag" data-vi="Hiện tại">Current</span>
+          </div>
+          <div>
+            <h3>Freelancer</h3>
+            <p class="role">Interior designer</p>
+          </div>
+        </article>
+
+        <article class="job reveal">
+          <div class="job-date"><span>02.2022 — 12.2026</span></div>
+          <div>
+            <h3>945 Design Construction Design Company Limited</h3>
+            <p class="role">Senior interior designer · Team leader · Manager · CEO</p>
+          </div>
+          <ul class="job-list">
+            <li data-vi="Thiết kế nội thất: nhà ở, căn hộ, văn phòng">Interior design: house, apartment, office</li>
+            <li data-vi="Làm việc, trao đổi trực tiếp với khách hàng">Meeting and working with clients</li>
+            <li data-vi="Duyệt hồ sơ bản vẽ thiết kế">Design drawing approval</li>
+            <li data-vi="Kiểm tra bản vẽ thi công (shopdrawing) nội thất">Reviewing interior shop drawings</li>
+            <li data-vi="Giám sát thi công">Construction supervision</li>
+            <li data-vi="Tổ chức và điều hành thi công">Organizing and overseeing construction</li>
+          </ul>
+        </article>
+
+        <article class="job reveal">
+          <div class="job-date"><span>04.2021 — 02.2022</span></div>
+          <div>
+            <h3>Vstudio Architecture Company Limited</h3>
+            <p class="role">Senior interior designer · Interior shopdrawing</p>
+          </div>
+          <ul class="job-list">
+            <li data-vi="Thiết kế nội thất: nhà ở, căn hộ, văn phòng">Interior design: house, apartment, office</li>
+            <li data-vi="Triển khai bản vẽ thi công nội thất">Interior shop drawings</li>
+          </ul>
+        </article>
+
+        <article class="job reveal">
+          <div class="job-date"><span>06.2019 — 04.2021</span></div>
+          <div>
+            <h3>Tropical House</h3>
+            <p class="role">Interior designer · Team leader</p>
+          </div>
+          <ul class="job-list">
+            <li data-vi="Thiết kế nội thất: nhà ở, căn hộ, phòng karaoke">Interior design: house, apartment, karaoke room</li>
+            <li data-vi="Giám sát thi công">Construction supervision</li>
+            <li data-vi="Duyệt hồ sơ bản vẽ thiết kế">Design drawing approval</li>
+          </ul>
+        </article>
+
+        <article class="job reveal">
+          <div class="job-date"><span>05.2018 — 06.2019</span></div>
+          <div>
+            <h3>WAYS Company Limited</h3>
+            <p class="role">Interior designer</p>
+          </div>
+          <ul class="job-list">
+            <li data-vi="Thiết kế nội thất cửa hàng game">Game store interior design</li>
+            <li data-vi="Thiết kế nội thất quán gaming café">Gaming café interior design</li>
+          </ul>
+        </article>
+
+        <article class="job reveal">
+          <div class="job-date"><span>04.2017 — 05.2018</span></div>
+          <div>
+            <h3>DOCTOR HOUSE Technical Trading &amp; Services Company Limited</h3>
+            <p class="role">Interior designer</p>
+          </div>
+          <ul class="job-list">
+            <li data-vi="Thiết kế nội thất nhà ở">House interior design</li>
+            <li data-vi="Thiết kế nội thất căn hộ">Apartment interior design</li>
+          </ul>
+        </article>
       </div>
     </section>
 
-    <section class="philosophy" id="philosophy">
-      <p class="section-label">PHILOSOPHY</p>
-      <h2 class="philosophy-question">
-        Every drawing is a promise:<br>
-        the finished space should<br>
-        match the paper.
-      </h2>
-    </section>
-
-    <section class="contact-band" id="contact">
-      <div class="contact-img-wrap">
-        <img class="contact-img" src="images/contact.webp" alt="" loading="lazy">
+    <!-- ═════════ EDUCATION & SKILLS ═════════ -->
+    <section class="block wrap" data-spy-section="experience">
+      <div class="two">
+        <div class="edu reveal">
+          <span class="eyebrow" data-vi="Học vấn">Education</span>
+          <div class="years">2013 — 2018</div>
+          <p class="school" data-vi="Trường Đại học Công nghệ TP. Hồ Chí Minh (HUTECH)">Ho Chi Minh City University of Technology (HUTECH)</p>
+          <p class="major" data-vi="Chuyên ngành: Thiết kế nội thất">Major: Interior design</p>
+        </div>
+        <div class="reveal">
+          <span class="eyebrow" data-vi="Kỹ năng &amp; phần mềm">Skills &amp; software</span>
+          <ul class="skills">
+            <li>Autodesk 3ds Max</li>
+            <li>Autodesk AutoCAD</li>
+            <li>SketchUp</li>
+            <li>V-Ray rendering</li>
+            <li>Corona rendering</li>
+            <li>Photoshop</li>
+          </ul>
+        </div>
       </div>
-      <a href="mailto:tienvu.id@gmail.com" class="contact-link">
-        <span class="contact-heading">Let's work together</span>
-        <span class="contact-arrow" aria-hidden="true">→</span>
-      </a>
     </section>
   </main>
 
-  <footer class="footer" id="footer">
-    <div class="footer-columns">
-      <div class="footer-col-nav">
-        <h3 class="footer-heading">NAVIGATION</h3>
-        <ul class="footer-links">
-          <li><a href="#top" class="footer-link">Home</a></li>
-          <li><a href="#about" class="footer-link">About</a></li>
-          <li><a href="#projects" class="footer-link">Projects</a></li>
-          <li><a href="#experience" class="footer-link">Experience</a></li>
-          <li><a href="#education" class="footer-link">Education</a></li>
-          <li><a href="#skills" class="footer-link">Skills</a></li>
-          <li><a href="#contact" class="footer-link">Contact</a></li>
-        </ul>
+  <!-- ═════════ CONTACT ═════════ -->
+  <section id="contact" class="contact" data-spy-section="contact">
+    <div class="wrap">
+      <span class="eyebrow" data-vi="Liên hệ">Contact</span>
+      <h2 class="h2" data-vi="Cùng tạo nên không gian của bạn.">Let's shape your space.</h2>
+      <div class="links">
+        <a href="https://www.behance.net/tienvuid" target="_blank" rel="noopener">Behance <small>behance.net/tienvuid ↗</small></a>
+        <a href="https://facebook.com/tienvid" target="_blank" rel="noopener">Facebook <small>facebook.com/tienvid ↗</small></a>
+        <!-- Muốn thêm email / số điện thoại: bỏ dấu comment 2 dòng dưới và sửa lại
+        <a href="mailto:email-cua-ban@gmail.com">Email <small>email-cua-ban@gmail.com ↗</small></a>
+        <a href="tel:+84900000000">Phone <small>0900 000 000 ↗</small></a>
+        -->
       </div>
-
-      <div class="footer-col-social">
-        <h3 class="footer-heading">SOCIAL</h3>
-        <ul class="footer-links">
-          <li><a href="https://www.instagram.com/tienvu.id/" target="_blank" rel="noopener noreferrer" class="footer-link">Instagram</a></li>
-          <li><a href="https://www.behance.net/tienvuid" target="_blank" rel="noopener noreferrer" class="footer-link">Behance</a></li>
-          <li><a href="mailto:tienvu.id@gmail.com" class="footer-link">Email</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-col-contact">
-        <h3 class="footer-heading">CONTACT</h3>
-        <ul class="footer-links">
-          <li><a href="tel:+84966579250" class="footer-link">0966 579 250</a></li>
-          <li><a href="mailto:tienvu.id@gmail.com" class="footer-link">tienvu.id@gmail.com</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-col-mark">
-        <div class="footer-wordmark">VŨ QUANG TIẾN</div>
-      </div>
+      <footer>
+        <span>© <span id="year">2026</span> Vũ Quang Tiến</span>
+        <span>Interior designer · Freelance</span>
+      </footer>
     </div>
-
-    <p class="footer-closing">
-      Vũ Quang Tiến · 945 Design © <span class="footer-closing-year">2026</span>
-    </p>
-  </footer>
+  </section>
 
   <script>
     (function () {
-      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      const revealTargets = document.querySelectorAll(
-        '.intro-label, .intro-statement, .project-left, .project-right, .reveal, .philosophy-question, .footer-wordmark'
-      );
+      var root = document.documentElement;
+      root.classList.add('js');
+      var $ = function (s, c) { return (c || document).querySelector(s); };
+      var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
+      var pad = function (n, w) { n = String(n); while (n.length < w) n = '0' + n; return n; };
 
-      if (reducedMotion || !('IntersectionObserver' in window)) {
-        revealTargets.forEach((el) => el.classList.add('is-visible'));
-        return;
+      /* Năm hiện tại + số năm kinh nghiệm tự cập nhật */
+      var now = new Date();
+      $('#year').textContent = now.getFullYear();
+      $$('[data-years-since]').forEach(function (el) {
+        var p = el.getAttribute('data-years-since').split('-');
+        var u = el.getAttribute('data-years-until');
+        var end = now;
+        if (u) { u = u.split('-'); var e = new Date(+u[0], +u[1] - 1, 1); if (e < now) end = e; }
+        var months = (end.getFullYear() - +p[0]) * 12 + (end.getMonth() + 1 - +p[1]);
+        el.textContent = Math.max(0, Math.floor(months / 12));
+      });
+
+      /* Lưới dự án: lọc theo loại; mặc định hiện 12 dự án đầu, bấm nút để xem tất cả */
+      var LIMIT = 12, expanded = false, filter = 'all';
+      var cards = $$('.card'), moreBtn = $('#more'), moreWrap = $('.more'), empty = $('#emptyNote');
+      function applyGrid() {
+        var shown = 0, matches = 0, vi = root.lang === 'vi';
+        cards.forEach(function (c) {
+          var match = filter === 'all' || c.dataset.cat === filter;
+          if (match) matches++;
+          var vis = match && (expanded || shown < LIMIT);
+          if (vis) shown++;
+          c.classList.toggle('is-hidden', !vis);
+        });
+        empty.classList.toggle('show', matches === 0);
+        moreWrap.hidden = matches <= LIMIT;
+        moreBtn.textContent = expanded ? (vi ? 'Thu gọn' : 'Show fewer')
+          : (vi ? 'Xem tất cả ' + matches + ' dự án' : 'View all ' + matches + ' projects');
       }
 
-      const observer = new IntersectionObserver(
-        (entries, obs) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('is-visible');
-              obs.unobserve(entry.target);
-            }
+      /* EN / VI: nội dung gốc trong HTML là tiếng Anh, bản tiếng Việt nằm trong data-vi */
+      var items = $$('[data-vi]');
+      items.forEach(function (el) { el.setAttribute('data-en', el.innerHTML); });
+      var langBtns = $$('.lang button');
+      function setLang(lang) {
+        items.forEach(function (el) { el.innerHTML = el.getAttribute(lang === 'vi' ? 'data-vi' : 'data-en'); });
+        root.lang = lang;
+        langBtns.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
+        try { localStorage.setItem('lang', lang); } catch (e) {}
+        applyGrid();
+      }
+      langBtns.forEach(function (b) { b.addEventListener('click', function () { setLang(b.dataset.lang); }); });
+      var saved = null;
+      try { saved = localStorage.getItem('lang'); } catch (e) {}
+      if (saved === 'vi') setLang('vi');
+      applyGrid();
+
+      /* Ảnh lớn: trượt qua 4 dự án. Ảnh 2-4 chỉ tải sau khi trang đã tải xong */
+      var slides = $$('.slide');
+      function load(s) { var d = s.getAttribute('data-src'); if (d && !s.getAttribute('src')) s.src = d; }
+      window.addEventListener('load', function () { slides.forEach(load); });
+      var idx = 0, cur = $('#cur'), heroIdx = $('#heroIdx');
+      $('#tot').textContent = pad(slides.length, 2);
+      function show(n) {
+        idx = (n + slides.length) % slides.length;
+        load(slides[idx]);
+        slides.forEach(function (s, i) { s.classList.toggle('is-on', i === idx); });
+        heroIdx.textContent = pad(idx + 1, 3);
+        cur.textContent = pad(idx + 1, 2);
+      }
+      $('#prev').addEventListener('click', function () { show(idx - 1); });
+      $('#next').addEventListener('click', function () { show(idx + 1); });
+
+      /* Bộ lọc loại dự án + nút xem tất cả */
+      var tabs = $$('.tab');
+      tabs.forEach(function (t) {
+        t.addEventListener('click', function () {
+          filter = t.dataset.filter; expanded = false;
+          tabs.forEach(function (o) { o.setAttribute('aria-pressed', String(o === t)); });
+          applyGrid();
+        });
+      });
+      moreBtn.addEventListener('click', function () {
+        expanded = !expanded;
+        applyGrid();
+        if (!expanded) $('#projects').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+
+      /* Ảnh lỗi (mất mạng / Behance đổi đường dẫn): để trống khung, vẫn còn tên dự án bên dưới */
+      $$('.ph img').forEach(function (im) {
+        function bad() { im.style.visibility = 'hidden'; }
+        im.addEventListener('error', bad);
+        if (im.complete && im.naturalWidth === 0 && im.getAttribute('src')) bad();
+      });
+
+      /* Menu trên điện thoại */
+      var menuBtn = $('#menuBtn'), links = $('#navLinks');
+      function closeMenu() { links.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); }
+      menuBtn.addEventListener('click', function () {
+        var open = links.classList.toggle('open');
+        menuBtn.setAttribute('aria-expanded', String(open));
+      });
+      $$('a', links).forEach(function (a) { a.addEventListener('click', closeMenu); });
+
+      /* Thanh điều hướng: viền khi cuộn + đánh dấu mục đang xem */
+      var nav = $('#nav');
+      function onScroll() { nav.classList.toggle('is-stuck', window.scrollY > 8); }
+      onScroll();
+      window.addEventListener('scroll', onScroll, { passive: true });
+
+      var spyLinks = $$('[data-spy]');
+      function mark(name) {
+        spyLinks.forEach(function (a) { a.classList.toggle('is-active', a.dataset.spy === name); });
+      }
+      mark('projects');
+      if ('IntersectionObserver' in window) {
+        var spy = new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) { if (en.isIntersecting) mark(en.target.getAttribute('data-spy-section')); });
+        }, { rootMargin: '-40% 0px -55% 0px' });
+        $$('[data-spy-section]').forEach(function (s) { spy.observe(s); });
+        $('#projects').setAttribute('data-spy-section', 'projects');
+        spy.observe($('#projects'));
+      }
+
+      /* Hiện dần khi cuộn tới */
+      var els = $$('.reveal');
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) {
+            if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
           });
-        },
-        { threshold: 0.15 }
-      );
-
-      revealTargets.forEach((el) => observer.observe(el));
-
-      // Parallax drift on contact portrait at 0.9x page speed
-      const contactBand = document.querySelector('.contact-band');
-      const contactImgWrap = document.querySelector('.contact-img-wrap');
-      if (contactBand && contactImgWrap) {
-        let ticking = false;
-        const updateParallax = () => {
-          const rect = contactBand.getBoundingClientRect();
-          const vh = window.innerHeight || document.documentElement.clientHeight;
-          if (rect.bottom > 0 && rect.top < vh) {
-            const centerOffset = rect.top + rect.height / 2 - vh / 2;
-            const drift = centerOffset * 0.1;
-            contactImgWrap.style.transform = `translate3d(0, ${drift}px, 0)`;
-          }
-          ticking = false;
-        };
-
-        window.addEventListener(
-          'scroll',
-          () => {
-            if (!ticking) {
-              window.requestAnimationFrame(updateParallax);
-              ticking = true;
-            }
-          },
-          { passive: true }
-        );
-        updateParallax();
+        }, { threshold: 0.1, rootMargin: '0px 0px -5% 0px' });
+        els.forEach(function (el) { io.observe(el); });
+      } else {
+        els.forEach(function (el) { el.classList.add('in'); });
       }
     })();
   </script>
